@@ -1,10 +1,10 @@
-# You Have the Time. You Have the Energy. You Just Lack Strategy.
+# You Have the Time. You Have the Energy. You Just Lack Strategy
 
-You wake up, sit at your desk, and immediately begin performing productivity. 
+You wake up, sit at your desk, and immediately begin performing productivity.
 
 You open three note-taking apps, color-code a calendar, and reorganize a database of ideas you will never read again. You spend eight hours in a frenzy of "productive procrastination," convincing yourself that because your hands are moving, you are making progress.
 
-But at the end of the day, when you look at the one metric that actually matters, the dial hasn't moved. 
+But at the end of the day, when you look at the one metric that actually matters, the dial hasn't moved.
 
 You are exhausted. You are trying hard. But you are running in place.
 
@@ -16,9 +16,9 @@ You need strategy.
 
 ## Strategy is Choice
 
-We live in a culture that treats "keeping your options open" as a virtue. It isn't. Keeping your options open is a symptom of indecision. 
+We live in a culture that treats "keeping your options open" as a virtue. It isn't. Keeping your options open is a symptom of indecision.
 
-Strategy is the exact opposite. **Strategy is choice.** 
+Strategy is the exact opposite. **Strategy is choice.**
 
 More specifically, strategy is an integrated set of choices that uniquely positions you to win. It is the ruthless decision to do a few critical things, and to ignore everything else.
 
@@ -41,13 +41,13 @@ True strategy requires answering five interrelated questions:
 
 Most people confuse the *container* with the *transformation*.
 
-Ask a chef what their dream job is, and they will say: *"To own my own restaurant."* 
+Ask a chef what their dream job is, and they will say: *"To own my own restaurant."*
 
 No, it isn't. Running a restaurant is a logistical nightmare of supply chains, payroll, and building maintenance. Their *actual* dream is to create memorable experiences through food, explore culinary creativity, and bring people together. A restaurant is just one container to accomplish that.
 
-Ask a writer what they are passionate about, and they will say: *"Writing novels."* 
+Ask a writer what they are passionate about, and they will say: *"Writing novels."*
 
-No, they are passionate about storytelling, structuring complex ideas, and facilitating understanding between different perspectives. A novel is simply one container. 
+No, they are passionate about storytelling, structuring complex ideas, and facilitating understanding between different perspectives. A novel is simply one container.
 
 When you confuse the container with the passion, you build a prison for your own mind. You focus on the administrative overhead of the container rather than the leverage of the core transformation.
 
@@ -55,14 +55,12 @@ When you confuse the container with the passion, you build a prison for your own
 
 ## The 7-Day Life Strategy Protocol
 
-This is not a general self-help group. This is not a library of passive resources. 
+This is not a general self-help group. This is not a library of passive resources.
 
-This is a **7-day behavioral engine** designed to force the gate of attention open. We are going to strip away the noise and locate the signal. 
+This is a **7-day behavioral engine** designed to force the gate of attention open. We are going to strip away the noise and locate the signal.
 
 Over the next seven days, you will receive one daily prompt. Each prompt requires honest, aggressive self-reflection. You will write for at least two to fifteen minutes a day, dismantling your current illusions and building a razor-sharp mental operating system.
 
-The cost of entry is honest self-reflection. 
+The cost of entry is honest self-reflection.
 
 **Are you willing to pay?**
-
-[ Enter your email to begin the 7-Day Protocol ]
