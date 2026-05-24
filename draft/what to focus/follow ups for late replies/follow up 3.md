@@ -1,0 +1,1 @@
+you can take a screenshot of the word count or a blurry picture could also work
