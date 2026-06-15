@@ -1,0 +1,7 @@
+{
+  "markdownlint.enable": false,
+  "markdown.validate.enabled": false,
+  "workbench.editorAssociations": {
+    "*.md": "vscode.markdown.preview.editor"
+  }
+}

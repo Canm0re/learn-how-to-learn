@@ -1,2 +1,0 @@
-you aren't supposed to know the answer you are supposed to FIND OUT
-William James, the great American psychologist, once remarked that he did not know what he thought until he had written his thoughts down. When he didn't know what to write, he wrote about anything that came to mind. Eventually, his ideas became focused and clarified.

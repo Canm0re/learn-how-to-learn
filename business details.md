@@ -6,7 +6,7 @@ This document captures the full strategy **Knowledge Executive** a Skool.com com
 The offer is not "a community about learning how to learn." It is a **Skool-native training system** for people who think for a living and want a first brain that delivers under pressure.
 
 Core strategic choices:
-- Platform: **Skool only**
+- Platform: **Skool.com only**
 - Pricing: **7-day trial**, then **$67/month**, card required up front
 - Positioning: **transformation first**, community as the delivery mechanism
 - Front-door doctrine: one enemy, one identity, one method
@@ -35,7 +35,7 @@ Core strategic choices:
 ## Offer Positioning
 
 ### Core promise
-"Turn information overload into clear thinking, stronger memory, and better output. Stop archiving. Start encoding."
+"Stop drowning in unread books and courses. Learn how to turn information into clear thinking and better output. Stop archiving. Start encoding."
 
 ### What the offer is NOT
 - not a general productivity community
@@ -50,7 +50,7 @@ Core strategic choices:
 
 
 ### Community Name
-**Knowledge Executive**
+**Learn how to learn**
 
 ### About Page / Community Description
 Athletes obsess over the basics. pianists drill scales. Golfers practice their swing daily.
@@ -65,9 +65,9 @@ Your brain is your primary asset. It is the engine of your career. Yet you don�
 
 You spend your day in a frenzy of “productive procrastination” organizing and hoarding information.
 
-Forgetting the goal isn’t a perfect ‘second brain,’ but a first brain that delivers under pressure.
+The goal is to build a brain that delivers under pressure.
 
-We break down the neuroscience of learning into actionable frameworks to help you create a brain that can:
+We break down the neuroscience of learning into actionable frameworks that help you:
 
 - Synthesize ideas to solve problems faster.
 
@@ -80,12 +80,13 @@ We break down the neuroscience of learning into actionable frameworks to help yo
 
 Simple. Structured. Built to change how you think.
 
-## Skool Page Visual Strategy
+## Skool about page images
 
 ### Image 1: Who This Is For
 
 ### Headline
 **WHO THIS IS FOR**
+For solo Knowledge workers who are done mistaking preparation for progress and want to ship meaningful output every week.
 
 #### Left side
 **This is for you if:**
@@ -129,17 +130,14 @@ It contrasts two models of progress: unrealistic instant acceleration from “0 
 
 This is a manga collage divided into numbered sections. It shows the same dark-coated figure in different intellectual environments: a huge library, a writing desk, a workshop/lab, an overwhelming idea storm, and a grand mathematical/scientific chamber.
 
-The text says things like:
+The text says:
 
 1. “You don’t have ideas because you don’t read.”
 2. “You can’t articulate ideas because you don’t write.”
 3. “You can’t leverage ideas because you don’t build.”
 4. “You feel overwhelmed because your mind wants ideas to flow but you won’t let them.”
-5. “There are plenty of learning-enhancing practice strategies that have been tested scientifically... They might as well be laws of physics.”
+5. “There are plenty of learning-enhancing practice strategies that have been tested scientifically, numerous times and are completely replicable. They might as well be laws of physics.”
 
-This image is selling a learning/productivity philosophy: **input through reading, clarity through writing, leverage through building, and mastery through tested practice methods.**
-
-It feels aimed at people who want to become creators, entrepreneurs, students, builders, or knowledge workers.
 
 ### Image 5
 
@@ -153,7 +151,10 @@ The text includes:
 
 > “The same cues produce the same effects.”
 
-> “You are simply recreating survival scripts from childhood.”
+> “You are simply recreating survival scripts from childhood.
+> Unless you examine your origin, your destiny is inherited”
+
+> “Ahead of you stands The self you have been becoming.”
 
 > “Truth is the great disruptor.”
 
@@ -162,8 +163,6 @@ The text includes:
 > “The prophecy ends. And life begins.”
 
 This one is more about **identity transformation**. It suggests that your current life is the result of unconscious patterns, and that deliberate work, truth, and fear-facing can rewrite your trajectory.
-
-The aesthetic is deliberately dramatic: manga hero, dark architecture, cosmic backgrounds, “threshold” language, and transformation symbolism. It makes self-improvement feel like an epic narrative rather than a checklist.
 
 ## Problem Statement
 People who think for a living feel like they are drowning in information. The problem is not just volume. It is the loss of trust in their own ability to capture what matters, connect it to prior knowledge, retain it, and turn it into clear thought. The proposed product is a community-first metalearning system for knowledge workers under cognitive overload.
@@ -199,18 +198,11 @@ The user should feel less mentally flooded and more able to turn inputs into cle
 - Async by default
 - No live calls
 - Must feel like a new category beyond generic PKM/productivity communities
-- First version must stay focused and avoid pretending to be a full platform
+- First version must stay focused
 - The system must change behavior, not just provide smart content.
-- Marketing format is fixed for now: iMessage screenshot Carousals in Instagram and TikTok.
-- The existing scripts already have emotional truth. The main issue is structure and timing, not total creative bankruptcy.
-- Offer is still pre-product and abstract. There is no validated cold-traffic bridge yet.
 
 ## Approach: Guided Practice Community
-Position it from day one as a new category, part community, part curriculum, part intellectual operating system.
-
-The community is centered on one repeatable metalearning system, with weekly rituals, prompts, accountability.
-
-And the curriculum is structured and organized around how information travels from Sensory Memory to Long-term Memory
+The curriculum is structured and organized around how information travels from Sensory Memory to Long-term Memory
 
 ``` mermaid 
 graph TD
@@ -225,13 +217,8 @@ Inside the Course tab we would have 3 modules:
 inside each Module there can only be 3 folders for content organization any more than 3 and it would be overwhelming.
 
 Pros:
-- Fastest path to something real
-- Gives members tangible assets
 - Keeps the promise clear
-- Easy to explain and test
-- Strong chance of visible behavior change
 - Memorable category framing
-- Matches the user's ambition
 
 Cons:
 - Easier to overbuild
@@ -243,13 +230,8 @@ Cons:
 - Risk of creating a resource dump instead of a behavior loop
 
 
-## V1 Spec
-The product promise is: overloaded knowledge workers get a working async system for turning inputs into clear outputs.
-
-Start with one behavioral engine that helps members capture what matters, connect ideas, retain them, and produce short synthesis artifacts. If that works, then the larger category story becomes earned instead of decorative.
-
 ## Success Criteria
-A first launch is successful if, after 2-4 weeks:
+A first launch is successful if, after 4 weeks:
 - members self-report reduced information overwhelm on a simple weekly 1-5 score
 - members self-report higher clarity in turning inputs into outputs
 - the experience feels distinct from generic PKM or productivity spaces
