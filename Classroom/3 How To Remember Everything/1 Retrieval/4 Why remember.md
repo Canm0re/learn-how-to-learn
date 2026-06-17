@@ -1,6 +1,6 @@
 AI can give you any fact instantly. So why remember anything at all?
 
-The more we outsource memory to machines, the less we are able to think clearly. When you stop remembering things, you are not just forgetting facts. You are erasing the internal scaffolding that helps you reason, create, and learn. And that connects directly to why we are building Schema.
+The more we outsource memory to machines, the less we are able to think clearly. When you stop remembering things, you are not just forgetting facts. You are erasing the internal scaffolding that helps you reason, create, and learn. And that connects directly to why this system exists.
 
 ## The memory paradox
 
@@ -24,9 +24,9 @@ Your brain constantly guesses what should happen next and updates itself when it
 
 If you have memorized your multiplication tables, and a calculator tells you that 5 times 10 is 500, you feel it instantly. Your brain corrects it. But if you never learned those tables, nothing feels wrong. You just accept it. No surprise, no correction, no learning.
 
-## Why Schema exists
+## How this system helps
 
-Schema helps you build these internal shortcuts. We are not trying to cram your brain with facts. We are giving you a system to create mental models you can use automatically, without breaking your flow.
+This system helps you build these internal shortcuts. We are not trying to cram your brain with facts. We are giving you a method to create mental models you can use automatically, without breaking your flow.
 
 We follow how the brain naturally learns:
 

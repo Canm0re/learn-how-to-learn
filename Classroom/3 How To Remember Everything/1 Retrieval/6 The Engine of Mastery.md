@@ -61,23 +61,9 @@ Retrieval practice is essentially deliberate, learning-focused testing. It is fa
 
 It **deepens understanding**.
 
-The act of retrieval forces your brain to actively reconstruct knowledge.
+The act of retrieval forces your brain to actively reconstruct knowledge. This process uncovers gaps and strengthens connections, leading to more robust comprehension.
 
-This process uncovers gaps and strengthens connections.
-
-Leading to a more robust and nuanced comprehension.
-
-This isn't just theory; scientific evidence backs retrieval practice.
-
-Cognitive science research consistently demonstrates its effectiveness.
-
-Across diverse subjects and knowledge types.
-
-From factual recall to complex problem-solving.
-
-The benefits are widely validated and robust.
-
-Many of these [experiments](https://andymatuschak.org/prompts/Karpicke2011.pdf "https://andymatuschak.org/prompts/Karpicke2011.pdf") tested students **NOT🚫** with parroted memory questions but by asking them to make inferences, draw concept maps, or answer open-ended questions.
+This is not just theory. Decades of cognitive science research validate retrieval practice across diverse subjects — from factual recall to complex problem-solving. Many of these [experiments](https://andymatuschak.org/prompts/Karpicke2011.pdf "https://andymatuschak.org/prompts/Karpicke2011.pdf") tested students not with parroted memory questions but by asking them to make inferences, draw concept maps, or answer open-ended questions.
 
 But the power of retrieval practice within spaced repetition depends on one crucial element: the quality of your **prompts**.
 

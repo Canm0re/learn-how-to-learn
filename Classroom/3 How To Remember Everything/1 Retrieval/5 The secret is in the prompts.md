@@ -42,6 +42,6 @@ I am going to show you, step-by-step, how to forge prompts that ignite your mind
 
 You are about to learn what separates a useless question from one that builds understanding.
 
-> The prompt-writing framework in this section is based largely on [Andy Matuschak's work on spaced repetition prompts](https://andymatuschak.org/prompts/). I have simplified the language, added practical example cards, and built exercises so you leave with real skill — not just theory.
+> The prompt-writing framework in this section is based largely on Andy Matuschak's work on spaced repetition prompts.
 
 Let's begin.
