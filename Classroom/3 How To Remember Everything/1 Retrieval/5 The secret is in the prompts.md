@@ -40,8 +40,8 @@ This guide is that master key.
 
 I am going to show you, step-by-step, how to forge prompts that ignite your mind. Prompts that don't just help you remember—they help you **think**.
 
-You are about to learn what separates a useless question from one that builds genius.  
-  
-This section is Based largely on Andy Matuschak’s work on prompts, I simplified the language and added practical cards and AI tutors. so you can leave with real mastery not just skim through a dense scientific analysis.
+You are about to learn what separates a useless question from one that builds understanding.
 
-Get ready. Your transformation begins right now.
+> The prompt-writing framework in this section is based largely on [Andy Matuschak's work on spaced repetition prompts](https://andymatuschak.org/prompts/). I have simplified the language, added practical example cards, and built exercises so you leave with real skill — not just theory.
+
+Let's begin.

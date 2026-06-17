@@ -94,70 +94,37 @@ a prompt isn't worth reviewing just because it satisfies all properties I descri
 
 ---
 
-# Your Journey to Cognitive Mastery Begins Now
+## The Backlog Problem
 
-We've reached the culmination of our journey. Let's recap the transformative power you now wield.
+It will happen. Life interrupts. You skip a day of reviews. Then two. Then a week. Suddenly, hundreds of cards are waiting. The pile feels overwhelming.
 
-Remember the core message: **Prompts unlock understanding.**
+Do not panic. Do not try to clear the backlog in one session. That is how you burn out and abandon the system entirely.
 
-- It's not just about the _system_ of spaced repetition.
-    
-- It's about the _skill_ of crafting effective prompts.
-    
-- Master prompt writing, and you master spaced repetition.
-    
-- _Master spaced repetition, and you unlock_ **deep understanding**.
-    
+**Start small.** Set a realistic daily quota — 50 cards, maybe 100 if the backlog is large. Hit that number every day. Consistency shrinks the backlog steadily. Do not worry about clearing it instantly. Worry about showing up.
 
-#### We started by understanding Retrieval Practice: The Engine.
+The backlog is temporary. The long-term benefits — better memory, deeper understanding, faster thinking — are permanent.
 
-The science behind how active recall strengthens memory and deepens learning.
+One review at a time.
+---
 
-#### Then we explored The Properties of Effective Prompts.
+# What You Now Have
 
-The five essential qualities: **Focused, Precise, Consistent, Achievable, Effortful**. These are your guide.
+You now possess a complete system for retrieval practice.
 
-#### Next, we armed ourselves with The Types of Prompts for Different Knowledge.
+**Retrieval Practice** — the engine. Active recall builds stronger memory and deeper comprehension than any passive study method.
 
-**Factual, Procedural, Conceptual, Open Lists, and Salience**, each with its own prompt style.
+**The Five Commandments** — the standard. Focused, Precise, Consistent, Achievable, Effortful. Every prompt you write should pass these tests.
 
-#### Finally, we honed Prompt Writing Through Iteration and Refinement.
+**Prompt Types for Different Knowledge** — the toolkit. Factual, Procedural, Conceptual, Open Lists, and Salience — each with its own design principles.
 
-Embrace iteration, use the prompt tests, and revise based on experience.
+**Iteration and Revision** — the practice. Write prompts on first pass. Revise when they break. Delete when they no longer serve you. The emotional connection to your review sessions matters more than any technical rule.
 
-Consider the transformative benefits you gain:
+---
 
-- **Deeper, Lasting Understanding:** Go beyond surface-level knowledge to true comprehension.
-    
-- **Superior Retention and Recall:** Combat the forgetting curve and remember what you learn.
-    
-- **Enhanced Application and Problem-Solving:** Turn knowledge into actionable skills.
-    
-- **Boosted Creativity and Innovation:** Fuel your creative engine with deep knowledge.
-    
-- **Overall Cognitive Enhancement:** Sharpen your mind and unlock your cognitive potential.
-    
+This is the final gate.
 
-This is not just about better grades or passing tests.
+Attention gets information into your working memory. Encoding connects it to what you already know. Retrieval ensures it stays available — permanently, on demand, under pressure.
 
-This is about transforming yourself into a **powerful, lifelong learner**.
+You are not a passive consumer of information anymore. You have the tools to choose what you remember, to build expertise deliberately, and to compound your knowledge over time.
 
-This is about unlocking your cognitive potential and achieving **true mental mastery**.
-
-Your journey to cognitive mastery begins now.
-
-Embrace the craft of prompt writing.
-
-Experiment, iterate, and refine your techniques.
-
-Connect your learning to your deepest passions and goals.
-
-Go forth and write prompts that ignite not just memory, but **profound understanding**.
-
-Go forth and unleash your cognitive potential with spaced repetition!
-
-Go forth and become the master of your own mind!
-
-The power is in your hands.
-
-**Now, go use it! 🔥🔥🔥**
+The system is in your hands. Use it.
