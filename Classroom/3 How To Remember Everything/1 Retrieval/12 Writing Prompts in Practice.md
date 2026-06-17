@@ -98,9 +98,9 @@ a prompt isn't worth reviewing just because it satisfies all properties I descri
 
 It will happen. Life interrupts. You skip a day of reviews. Then two. Then a week. Suddenly, hundreds of cards are waiting. The pile feels overwhelming.
 
-Do not panic. Do not try to clear the backlog in one session. That is how you burn out and abandon the system entirely.
+Do not panic. Do not try to clear the backlog in one session. That is how you burn out and abandon the system entirely. A Domesticated mind quits when the system feels heavy.
 
-**Start small.** Set a realistic daily quota — 50 cards, maybe 100 if the backlog is large. Hit that number every day. Consistency shrinks the backlog steadily. Do not worry about clearing it instantly. Worry about showing up.
+**Start small.** Set a realistic daily quota — 50 cards, maybe 100 if the backlog is large. Hit that number every day. Consistency shrinks the backlog steadily. Do not worry about clearing it instantly. Worry about showing up. The discomfort is the work.
 
 The backlog is temporary. The long-term benefits — better memory, deeper understanding, faster thinking — are permanent.
 
@@ -127,4 +127,5 @@ Attention gets information into your working memory. Encoding connects it to wha
 
 You are not a passive consumer of information anymore. You have the tools to choose what you remember, to build expertise deliberately, and to compound your knowledge over time.
 
+**The era of passive consumption ends today.**
 The system is in your hands. Use it.

@@ -1,6 +1,6 @@
 This is about understanding _what things mean_ (their context, connections, definitions, and principles).
 
-Prompts here explore attributes, comparisons, causes, and significance. Simply asking "What is stock?" and memorizing a definition isn't enough. Your goal is to design a set of prompts that collectively trace the edges of the concept.
+Prompts here explore attributes, comparisons, causes, and significance. Simply asking "What is stock?" and memorizing a dictionary definition is passive consumption. Your goal as a Knowledge Executive is to design a set of prompts that collectively trace the edges of the concept. You don't just want to define it; you want to own it.
 
 Here are five lenses for understanding concepts:
 

@@ -1,6 +1,10 @@
 AI can give you any fact instantly. So why remember anything at all?
 
-The more we outsource memory to machines, the less we are able to think clearly. When you stop remembering things, you are not just forgetting facts. You are erasing the internal scaffolding that helps you reason, create, and learn. And that connects directly to why this system exists.
+A month ago, in the Trial, you learned that Grandmasters don't have better memories; they just have bigger "chunks" of knowledge. Encoding built those chunks. But if you stop there, those chunks dissolve back into noise.
+
+Retrieval is the engine that makes those chunks permanent. 
+
+When you stop remembering things, you are not just forgetting facts. You are erasing the internal scaffolding that helps you reason, create, and learn. And that connects directly to why this system exists.
 
 ## The memory paradox
 

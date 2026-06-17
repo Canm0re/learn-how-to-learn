@@ -1,3 +1,5 @@
+To learn how to forge world-class prompts, we cannot use abstract theory. We need raw material. Below is a simple recipe for Chicken Stock. Read it. In the following lessons, we are going to ruthlessly deconstruct it.
+
 Why a recipe? Because it contains every type of knowledge you need to master.
 
 1. **Factual:** The what.

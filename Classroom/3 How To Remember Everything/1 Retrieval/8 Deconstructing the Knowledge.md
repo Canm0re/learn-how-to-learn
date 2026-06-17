@@ -47,9 +47,9 @@ To know how to make chicken stock, you must know what ingredients to collect.
 
 ## Simple Facts
 
-A beginner would ask: “What do you need to make chicken stock?”
+A Domesticated Thinker asks: “What do you need to make chicken stock?”
 
-But this isn’t **precise** enough.
+But this isn’t **precise** enough. A vague prompt is a symptom of Domesticated Thinking. It's you hoping you understand instead of forcing yourself to.
 
 - Should you recall the quantities or just the names of the ingredients? and it depends on How much chicken stock are we making.
     

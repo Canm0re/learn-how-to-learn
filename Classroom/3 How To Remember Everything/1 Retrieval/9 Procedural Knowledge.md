@@ -4,6 +4,8 @@ now will move to the “instructions” section of the recipe, which describes h
 
 Prompts here emphasize sequence, steps, and execution.  
 Think cooking recipes, software workflows, scientific procedures.  
+Amateurs use recipes as crutches. Knowledge Executives use them as training weights. Let's deconstruct the procedure so you never have to look it up again.
+
 We can start by using the cloze-deletion method on the recipe steps, but a wordy prompt can dull concentration.
 
 ---

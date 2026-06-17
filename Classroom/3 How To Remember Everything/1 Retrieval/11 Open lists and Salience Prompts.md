@@ -126,7 +126,7 @@ Salience fades over time. If you don’t connect a new idea to something meaning
 
 Salience Prompts are for keeping ideas "top-of-mind" for practical use, Triggering awareness and application in relevant contexts.
 
-Think "when to use stock instead of water," "remembering to use chicken carcasses."
+As a Knowledge Executive, this is how you train your instincts. Instead of relying on a checklist, you program your mind to notice opportunities automatically. Think "when to use stock instead of water," "remembering to use chicken carcasses."
 
 Prompts here focus on context, application, and behavior change.
 
