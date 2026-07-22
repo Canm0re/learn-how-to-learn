@@ -1,0 +1,5 @@
+1. the 5 motivotors and their community posts.
+
+2. Build the community around Pedagogical Patterns (Teaching As a Design Science & Participatory_Pattern_Workshops)
+
+3. create the Encoding Course
