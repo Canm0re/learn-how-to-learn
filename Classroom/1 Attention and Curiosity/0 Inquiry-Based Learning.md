@@ -1,3 +1,5 @@
+[https://youtu.be/QlwkerwaV2E](https://youtu.be/QlwkerwaV2E)
+
 ## From Passive Observer to Active Detective
 
 Do you know that feeling of walking to the fridge, opening the door, and having no idea why you are there?

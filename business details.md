@@ -53,7 +53,10 @@ Core strategic choices:
 **Learn how to learn**
 
 ### About Page / Community Description
-Athletes obsess over the basics. pianists drill scales. Golfers practice their swing daily.
+Athletes obsess over the basics.
+Golfers practice their swing daily.
+Pianists drill scales.
+
 
 A Navy SEAL spends thousands of hours in the mud, mastering the fundamentals.
 
@@ -61,7 +64,8 @@ They are not chasing secrets. They are committed to the simple, hard work of pra
 
 This isn’t complicated. It’s a simple law: Practice creates improvement.
 
-Your brain is your primary asset. It is the engine of your career. Yet you don’t practice with it. instead, you outsource it.
+Your brain is your primary asset. It is the engine of your career. 
+Yet you don’t practice with it. instead, you outsource it.
 
 You spend your day in a frenzy of “productive procrastination” organizing and hoarding information.
 
@@ -78,7 +82,9 @@ We break down the neuroscience of learning into actionable frameworks that help 
 - Escape “Tutorial Hell”
 
 
-Simple. Structured. Built to change how you think.
+Simple. 
+Structured. 
+Built to change how you think.
 
 ## Skool about page images
 

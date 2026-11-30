@@ -1,3 +1,5 @@
+[https://www.youtube.com/watch?v=fHnmmb9aaFM](https://www.youtube.com/watch?v=fHnmmb9aaFM)
+
 # The Gate of Retrieval
 
 You have learned to direct your attention. You have learned to encode information into your long-term memory by building connections, compressing knowledge into chunks, and asking the right questions at the moment of first contact.
