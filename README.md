@@ -234,6 +234,5 @@ Cons:
 
 ## Success Criteria
 A first launch is successful if, after 4 weeks:
-- members self-report reduced information overwhelm on a simple weekly 1-5 score
+- members self-report reduced information overwhelm
 - members self-report higher clarity in turning inputs into outputs
-- the experience feels distinct from generic PKM or productivity spaces
