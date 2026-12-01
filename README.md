@@ -227,13 +227,9 @@ Pros:
 - Memorable category framing
 
 Cons:
-- Easy to overbuild
 - Risk of creating a resource dump instead of a behavior loop
-- Easy to sound grand before proving value
-- Heavy structure burden if taken too literally
 - Can become mushy unless anchored in one concrete async loop
 - Depends heavily on the quality of the ritual design
-- Risk of creating a resource dump instead of a behavior loop
 
 
 ## Success Criteria
