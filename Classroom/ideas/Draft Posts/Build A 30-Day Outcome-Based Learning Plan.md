@@ -38,5 +38,5 @@ Enjoy, you absolute legend!
 
 ## Resources
 
-- PDF attachment: `the prompt`
-- PDF attachment: `read her`
+- [the prompt](promptthe30dayautodidactprojectplanner.pdf)
+- [read her](readme.pdf)

@@ -29,4 +29,4 @@
 
 ## Resources
 
-- PDF attachment: `Cheat Sheet`
+- [Cheat Sheet](Build%20Your%20Community%20-%20Cheat%20Sheet%20V0.2.pdf)
