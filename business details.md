@@ -1,9 +1,9 @@
   ▎ “I’m working all day. I’m trying hard. I’m learning things. I’m building systems. But I’m still not moving the thing that actually matters.”
 ## Executive Summary
 
-This document captures the full strategy **Knowledge Executive** a Skool.com community.
+This document captures the full strategy behind "Learn how to learn" a Skool.com community.
 
-The offer is not "a community about learning how to learn." It is a **Skool-native training system** for people who think for a living and want a first brain that delivers under pressure.
+It is a **Skool-native training system** for people who think for a living and want a first brain that delivers under pressure.
 
 Core strategic choices:
 - Platform: **Skool.com only**
@@ -173,7 +173,7 @@ This one is more about **identity transformation**. It suggests that your curren
 ## Problem Statement
 People who think for a living feel like they are drowning in information. The problem is not just volume. It is the loss of trust in their own ability to capture what matters, connect it to prior knowledge, retain it, and turn it into clear thought. The proposed product is a community-first metalearning system for knowledge workers under cognitive overload.
 
-The real audience is not lazy people and not generic productivity seekers. It is solo knowledge workers who confuse motion with progress, perform productivity, and privately feel ashamed that all their effort is not turning into meaningful output.
+The target audience is not lazy people and not generic productivity seekers. It is solo knowledge workers who confuse motion with progress, perform productivity, and privately feel ashamed that all their effort is not turning into meaningful output.
 
 ## Target User & Narrowest Wedge
 Target user:
@@ -217,9 +217,9 @@ WM --> |Encoding| LTM[Long-term Memory]
 LTM --> |Retrieval| WM
 ```
 Inside the Course tab we would have 3 modules:
-1. Attention
-2. Encoding
-3. Retrieval
+1. **Attention and Curiosity**: How to build intense curiosity and signal to your brain that a piece of information is vital
+2. **Encoding**: How to make ideas stick by connecting, using and internalizing what matters.
+3. **How to Remember Everything**: Build a First Brain that can recall and apply knowledge under pressure.
 inside each Module there can only be 3 folders for content organization any more than 3 and it would be overwhelming.
 
 Pros:
@@ -227,7 +227,7 @@ Pros:
 - Memorable category framing
 
 Cons:
-- Easier to overbuild
+- Easy to overbuild
 - Risk of creating a resource dump instead of a behavior loop
 - Easy to sound grand before proving value
 - Heavy structure burden if taken too literally
