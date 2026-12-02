@@ -2,7 +2,7 @@
 
 ## 1. Why We Are Doing This
 
-**The Business Goal:** Maximize Day-7 trial conversion to `\$67/month` (card up front) inside a 100% async, no-live-calls Skool.com community.
+**The Business Goal:** Maximize Day-7 trial conversion to `$67/month` (card up front) inside a 100% async, no-live-calls Skool.com community.
 
 **The Customer Reality:** Our buyer is a solo knowledge worker who spends hours scrolling X, watching YouTube video essays, saving bookmarks, and buying courses/communities because it *feels* like moving forward—yet cannot recall or apply what they consumed 24 hours later. They do **not** arrive with a tidy study schedule or formal project notes. If onboarding feels like school homework, they will churn immediately. If the Classroom is left wide open, they will binge theory lessons, feel temporarily inspired, change zero habits, and cancel on Day 6.
 
@@ -10,7 +10,7 @@
 
 1. **Prediction Error (Day 0):** Expose the gap between *feeling* like they learn from X/YouTube and drawing a blank when asked to recall their last saved video/thread without peeking.
 2. **Productive Failure & Loewenstein's Information-Gap Theory (Day 1–2):** Let them experience a concrete, zero-shame recall failure on *their own* recent bookmark/video *before* unlocking the fix—creating a narrow, personal curiosity gap (*"Why did my brain delete that?"*).
-3. **Open-Loop Mechanism Test & Cold Retrieval (Day 3–6):** Have them hijack the *next* YouTube video or X thread they were already going to click using one protocol (no notes/bookmarks allowed), then ping them 48 hours later for a cold-recall "Coffee Test." Passing that test on Day 5–6 delivers undeniable personal proof right before the Day-7 `\$67` charge.
+3. **Open-Loop Mechanism Test & Cold Retrieval (Day 3–6):** Have them hijack the *next* YouTube video or X thread they were already going to click using one protocol (no notes/bookmarks allowed), then ping them 48 hours later for a cold-recall "Coffee Test." Passing that test on Day 5–6 delivers undeniable personal proof right before the Day-7 `$67` charge.
 
 ## 2. The Plan: Two Synchronized Tracks (Day 0–Day 7)
 
@@ -26,7 +26,7 @@ The trial runs on two parallel tracks that reinforce each other:
 | **Day 2 (Hour 48)** | *If no Autopsy posted:* Founder sends the **Hour-48 Stall DM** (A/B/C diagnostic with a private DM escape hatch). | `2. Attention and Curiosity` (explains why their Autopsy failed → points to Course 1) |
 | **Day 3–4** | Reads `2. Mission Before Input` + `5. Interrogate the Material` in Course 1. Hijacks the **next YouTube video or X thread** they were already going to open: sets 1 selfish question before hitting play, takes **zero notes/bookmarks**, and posts a 3-line **Bouncer Hijack** in `🧪 Bouncer Hijacks`. Founder replies with 1 casual "coffee pushback" question and tells them *not* to answer for 48 hours. | **Day 3:** `4. The Power of the Right Question` *(swapped)* — powers the Bouncer Hijack. **Day 4:** `3. The Diminishing Returns of Active Recall` *(swapped)* — builds tension for the 48h test. |
 | **Day 5–6** | Founder replies to their Day 3–4 thread with an `@[Name]` ping (triggering a Skool notification). Member answers cold without scrolling up. Founder confirms the **Day 0 `"blank"` → Day 5 cold retrieval** shift and **manually unlocks Course 2 (`Encoding`)**. | **Day 5:** `5. The Foundational Power of Memory` — lands the exact day they pass the Coffee Test. **Day 6:** `6. Why Goals Are Making You Miserable` — bridges into Month 1. |
-| **Day 7 (Billing)** | Card charges `\$67/mo`. **Course 3** unlocks automatically via Skool's 7-day time-drip. | Full core system now active. |
+| **Day 7 (Billing)** | Card charges `$67/mo`. **Course 3** unlocks automatically via Skool's 7-day time-drip. | Full core system now active. |
 
 ## 3. How We Will Do It: Step-by-Step Skool Setup
 
@@ -161,7 +161,7 @@ Track these 7 metrics across your **first 20–30 trial members** in a simple sp
 | **4. Honest Kill Rate** | `%` of Hijacks reporting an early tab-close (`"closed at 3 min"`) or admitting a gap | `15%–35%` | `0%` early closes + polished, essay-style summaries (signals secret note-taking / "Good Student" performance). |
 | **5. Coffee Test Cold Rate (Day 5–6)** | `%` of Day-5 `@mention` pings getting an unedited cold reply within 24h | `≥ 65%` of pings | Ghosting the ping, or overly polished AI/note-copied replies. |
 | **6. Drip-Only Lurkers** | `%` of joins completing `≥ 4` daily drip lessons with `0` Autopsies and `0` Hijacks | Track conversion split | High Drip-Only Lurker share (`> 40%`) **combined with** high Day-6 cancellation (means the drip is acting as a free newsletter substitute). |
-| **7. Day-7 Retention Lift** | `\$67` conversion rate: **Coffee Test Completers** vs. **Non-Completers** | `≥ 2.5×` higher for Completers | Flat conversion between Completers and Non-Completers (means the loop isn't driving perceived transformation). |
+| **7. Day-7 Retention Lift** | `$67` conversion rate: **Coffee Test Completers** vs. **Non-Completers** | `≥ 2.5×` higher for Completers | Flat conversion between Completers and Non-Completers (means the loop isn't driving perceived transformation). |
 
 ### Explicit Pivot Rules (After First 20–30 Trial Members)
 
