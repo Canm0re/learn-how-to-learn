@@ -48,6 +48,8 @@ Core strategic choices:
 - a doctrine-driven system
 - a way to improve focus, retention, synthesis, and real-world recall
 
+### Social Media Bio
+"I teach a system for ambitious pros to develop a genuine, intrinsic motivation and love for the process of learning."
 
 ### Community Name
 **Learn how to learn**
