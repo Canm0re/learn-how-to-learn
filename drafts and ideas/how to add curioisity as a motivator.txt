@@ -169,3 +169,101 @@ Track these 7 metrics across your **first 20–30 trial members** in a simple sp
 * **If Mirror Replies `> 60%` but Autopsy Activation `< 40%`:** Make the Bookmark Autopsy **DM-only** and reserve public posting strictly for Day 3 (`🧪 Bouncer Hijacks`).
 * **If Course 1 lesson completion `> 70%` but Hijack Execution `< 30%`:** Course 1 has too many lessons unlocked at once—strip Course 1 down to **only** `2. Mission Before Input` and `5. Interrogate the Material` until their first Hijack is posted.
 * **If Drip-Only Lurkers cancel at Day 6 while Loop Completers convert:** Tighten the bottom CTAs in the daily drip lessons (or shorten the essays) so reading never feels like "enough." If Drip-Only Lurkers convert strongly too, leave the drip untouched.
+
+# critique of the plan
+
+### Overall Verdict
+
+This is a massive upgrade over where you started. Whoever/whatever generated this actually listened to the cognitive principles: anchoring on X bookmarks and YouTube watch history meets your buyer in their real habit, the `"blank"` Auto-DM removes shame, the Day 0 → Day 5 arc directly targets Day-7 conversion, and the Falsification Scorecard (especially **Honest Kill Rate** and **Drip-Only Lurkers**) is legitimately sharp.
+
+**However, if you launch this exact spec as written, it will break in five predictable places**—mostly around **7-day timeline math**, **friction before payoff**, and **Skool's actual UI mechanics**. 
+
+Here are the 5 structural flaws to fix before you build it.
+
+---
+
+### 1. The Day 0 → Day 1 Redundancy + Manual-Unlock Dead Zone (Biggest Conversion Risk)
+
+Look at what you’re making a new paying-intent trialist do before they get *any* actual method:
+1. **Day 0 Auto-DM:** *"Think of your last saved YouTube video/X thread. Can you remember it? Reply `'blank'`."*
+2. Wait for founder to reply 1:1 and tell them to go post a Bookmark Autopsy.
+3. **Day 1 Public Post:** *"Grab your last saved YouTube video/X thread. What did you remember? (`'nothing'` counts.)"*
+4. Wait up to **24 hours** for founder to manually toggle Course 1 on.
+
+**Two things go wrong here:**
+* **Curiosity decay:** You open a clean Loewenstein information gap on Day 0 (`"blank"`), and then instead of letting them act on that itch, you ask them to repeat almost the exact same confession publicly in a forum—and then sit in a locked waiting room for up to 24 hours.
+* **The 7-day math breaks on normal human delays:** If someone joins Monday, stalls until your Wednesday Hour-48 DM, posts their Autopsy Wednesday night, gets Course 1 unlocked Thursday morning, reads lessons and runs a Hijack Friday… **48 hours later is Sunday—Day 7/8, *after* their $67 card charge.** Your primary proof-of-value event misses the billing cliff.
+
+**Surgical Fix:**
+* **Collapse Day 0 and Day 1, and start the clock earlier.** Make the Auto-DM point straight to the 3-line Autopsy (or accept their DM reply *as* the Autopsy for Day 0—don't make them do the same recall test twice).
+* **Don't gate the Hijack protocol behind a manual unlock.** Put the 2 short lessons required to run the Bouncer Hijack (`2. Mission Before Input` + `5. Interrogate the Material`) directly into **Day 1** of the open Start Here track, so a member can do **Autopsy (Day 0–1) → Hijack (Day 2–3) → Coffee Test (Day 4–5)**. That buys you a 48-hour safety buffer before Day-7 billing. Use the manual unlock for *bonus/deeper* Course 1 material or Course 2 (`Encoding`).
+
+---
+
+### 2. You Built a 15-Lesson Binge Trap Inside an Anti-Binge System
+
+Count the lessons unlocked during the 7-day trial in this spec:
+* **Course 0:** 7 daily drip lessons (`0` through `6`).
+* **Course 1:** 8 lessons unlocked all at once after the Autopsy.
+* **Total:** **15 lessons + 4 interactive tasks in 7 days.**
+
+This directly contradicts your own diagnosis. Even the spec's own Pivot Rule confesses to the flaw: *"If Course 1 lesson completion > 70% but Hijack Execution < 30%: strip Course 1 down to only lessons 2 & 5."* 
+
+Why wait 30 churned trialists to fix an error you already spotted on paper? And why drip conceptual essays like `6. Why Goals Are Making You Miserable` on Day 6 when you're trying to train *less consumption, more encoding*? Track B (a daily reading habit) actively competes with Track A (an action habit) and creates the exact "Drip-Only Lurker" problem you're worried about.
+
+**Surgical Fix:**
+* **Cut Course 1's trial payload down to ONLY the 2 lessons needed for the Hijack** (`Mission Before Input` + `Interrogate the Material`). Move the other 6 lessons to unlock *after* their first Hijack post (or into Week 2).
+* **Cut Course 0 from 7 lessons to 3–4 short, tactical triggers** synced strictly to the actions (Day 0: Mindset + Autopsy; Day 2: Why Autopsies Fail + Hijack setup; Day 4: Why Cold Retrieval Works; Day 6: How Week 2 Scales This). Move pure-essay pieces like `Why Goals Are Making You Miserable` into post-Day-7 content so the trial feels like a **drill**, not a newsletter.
+
+---
+
+### 3. Skool’s UI Breaks the "Don't Scroll Up" Coffee Test
+
+Look at Step C.5:
+> *48 hours after their Hijack post, reply to your own comment on their thread: `@[Name] 48 hours is up. Don't scroll up—what's your answer?`*
+
+In Skool, clicking an `@mention` notification drops the user **directly into that post**, with their original Day-3 summary and your Day-3 question sitting visually right above the reply box. Telling a human brain "don't look at the text two inches above your cursor" destroys the integrity of a cold-retrieval test—they'll catch keywords in peripheral vision and either peek out of habit or feel like the test was fake.
+
+**Surgical Fix:**
+* **Run the 48-Hour Coffee Test in Skool DM, not as a thread reply.** Send a clean DM: *"48 hours is up—without opening the Community tab, how would you answer [the pushback scenario]?"*
+* Bonus: DMs trigger a cleaner notification, feel higher-stakes and more personal right before billing, prevent accidental peeking, and make the follow-up Course 2 unlock DM seamless in the same thread.
+
+---
+
+### 4. The "Daily 10-Minute Cadence" Will Silently Break Around Member #15
+
+The spec assumes Skool has CRM features it doesn't actually have:
+* Skool has **no native filter** for `Joined: 2 days ago AND 0 posts` (you have to sort Members by newest and manually click/scan profiles).
+* Skool has **no native reminder** for *"show me Hijack posts from 48 hours ago that I haven't pinged yet."*
+* Writing a custom diagnostic reply to every Autopsy + inventing a custom "realistic snag" coffee pushback for every Hijack + tracking 48-hour clocks manually + toggling Course 1 & Course 2 permissions per member is **not 10 minutes/day** once you pass ~10 active trialists—it's 30–45 minutes of fragmented admin where people *will* slip through the cracks and miss their Day-5 ping.
+
+**Surgical Fix:**
+* **Use a dead-simple 1-tab tracker (Notion, Airtable, or Google Sheet)** from Day 1 with 5 columns: `Name | Join Date | Autopsy (Y/N) | Hijack Date → Coffee DM Due Date | Status`. If you don't track due dates outside Skool, you will miss Coffee Tests.
+* **Standardize 3 reusable "Coffee Pushback" prompts** so you aren't inventing bespoke Socratic scenarios from scratch for every YouTube video (e.g., *1. "Explain how you'd apply this to your current week in 2 sentences," 2. "What's the main case where this advice actually breaks?", 3. "If a skeptical client challenged this, what's your rebuttal?"*).
+
+---
+
+### 5. The $67/Month Value Gap ("Remembering a YouTube Video" ≠ "Knowledge Executive")
+
+Using YouTube/X bookmarks is a **great Day-0 wedge** because it's instant and zero-friction. 
+
+**The risk:** On Day 6, right before paying **$67/month** (which is high-ticket for Skool—close to $800/year), a sharp solo knowledge worker asks: *"Okay, cool, I remembered one YouTube video 48 hours later. Is that worth $67 every month?"*
+
+Your `README.md` promises: *"Turn information into clear thinking and better output... ship meaningful output every week."* Right now, the Hijack template stops at *"what changed how I think/act"*—it's still anchored to consumption, not **output**.
+
+**Surgical Fix:**
+* **Upgrade Line 1 of the Bouncer Hijack** from *"the 1 thing I actually needed before hitting play"* to:
+  > **`1. LIVE WORK BOTTLENECK:`** *The specific decision, draft, client problem, or project I'm working on this week that this video/thread might help with.*
+* **Upgrade the Coffee Test** to ask for **applied recall, not trivia recall**: *"Without peeking, how does what you extracted change [that specific work bottleneck] this week?"* Now Day 5 proves the actual $67/mo promise: turning raw inputs into usable judgment on real work.
+
+---
+
+### Quick Skool Platform Fact-Check
+* **7 single-lesson modules in Course 0:** Technically works for daily drip in Skool, *but* visually it stacks 7 folders with 6 padlocks on the left sidebar. If you trim Course 0 to 3–4 tactical modules labeled clearly (`Day 0: The Mirror`, `Day 1: The Bouncer`, `Day 4: The Coffee Test`), it looks intentional and matches your `README`'s anti-overwhelm rule.
+* **Level 2 unlock later:** Good instinct to keep unlocks manual at launch (`<15` active commenters). Level 2 (5 points) in Skool requires 5 likes from *other* members—if you turn that on too early in a quiet community, nobody can ever unlock Course 1.
+
+### Bottom Line: Should You Ship It?
+**Yes—after applying Fixes #1, #2, and #3.** Keep the Auto-DM, the Bookmark Autopsy, the Bouncer Hijack, the 48-hour Coffee Test, and the Falsification Scorecard—those are genuinely strong. Just:
+1. Eliminate the Day 0/Day 1 double-confession and don't manually gate the 2 Hijack lessons,
+2. Cut the trial classroom down from 15 lessons to ~5 tight tactical ones, and
+3. Deliver the 48-hour Coffee Test in DM (tied to a real work bottleneck) tracked on a 5-column sheet.
