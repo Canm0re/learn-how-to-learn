@@ -316,12 +316,12 @@ You can **also** use Connections by adding images to your prompts. The same fill
 - **Q.** Chicken stock ingredients:
     
 
-> ![image.png](https://assets.skool.com/f/7b00992f2f734ff28a6bc876162f338e/9ac3eb3311c246afafe5af51add27e12eb18b0481336447a810b0b7d346c9d1e "image.png")
+> ![image.png](https://storage.googleapis.com/my-course-images/-carrots.png)
 
 - **A.** Carrots
     
 
-![image.png](https://assets.skool.com/f/7b00992f2f734ff28a6bc876162f338e/fd49b799ff4642ba94512cf3aaef2a6fd32d05741623476c920c580be653b8e3 "image.png")
+![image.png](https://storage.googleapis.com/my-course-images/%2Bcarrots.png)
 
 ---
 
@@ -331,7 +331,7 @@ Of course, adding hints and Connections is extra work. You don’t need to use t
 
 Writing good prompts often involves _interpretation_.
 
-![definition-poster (1).png](https://assets.skool.com/f/7b00992f2f734ff28a6bc876162f338e/2e2a63acca744e6488b5957eb3cacba50eb3a5c70c544292a56fcc5aae00305f-md.png "definition-poster (1).png")
+![interpretation.png](https://storage.googleapis.com/my-course-images/interpretation.png)
 
 Writing world-class prompts is not about copying and pasting. It's about interpretation.
 

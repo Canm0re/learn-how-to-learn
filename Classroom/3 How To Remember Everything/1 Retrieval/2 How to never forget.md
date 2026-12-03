@@ -10,11 +10,11 @@ This is where a spaced repetition app becomes essential. We recommend [Anki](htt
 
 You create a card with a question on the front and an answer on the back. When you review, you see the question first:
 
-![image.png](https://assets.skool.com/f/7b00992f2f734ff28a6bc876162f338e/1b3e444646174ced821d36345f07f13a61b1c598fac54fadb125e452333032bf "image.png")
+![image.png](https://storage.googleapis.com/my-course-images/anki1.png)
 
 You attempt to answer from memory. Then you reveal the answer and check yourself:
 
-![image.png](https://assets.skool.com/f/7b00992f2f734ff28a6bc876162f338e/c29004dc04734654af928adba5acba1b23723808829544d2891699c7b6631b1b "image.png")
+![image.png](https://storage.googleapis.com/my-course-images/anki2.png)
 
 Then you tell Anki how well you remembered.
 

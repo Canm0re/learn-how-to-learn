@@ -128,7 +128,7 @@ As an exercise for writing prompts for conceptual knowledge, try writing prompts
 
 Wrote your notes before scrolling past this image.
 
-![image.png](https://assets.skool.com/f/7b00992f2f734ff28a6bc876162f338e/571afa13ced146958894c68ec1bcdb5975810fe643a74d69ae530af86d091391-md.png "image.png")
+![image.png](https://storage.googleapis.com/my-course-images/japn.png)
 
 ---
 

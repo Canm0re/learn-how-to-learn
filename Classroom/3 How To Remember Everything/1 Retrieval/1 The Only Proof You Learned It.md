@@ -24,7 +24,7 @@ Why nonsense syllables? Because he wanted to isolate pure memory from meaning. N
 
 He charted the results.
 
-![image.png](https://assets.skool.com/f/7b00992f2f734ff28a6bc876162f338e/a16c95ee0cdd412e932729f737f62d00043420eab82b4544a642d20ca18cf1aa "image.png")
+![image.png](https://storage.googleapis.com/my-course-images/forgetting%20curve.png)
 
 This is the Forgetting Curve.
 
@@ -36,7 +36,7 @@ But Ebbinghaus did not stop there. He re-tested himself. Repeatedly. And he disc
 
 **Each review resets and flattens the curve.**
 
-![Blog-34-Forgetting-Curve-Infographic.jpg](https://assets.skool.com/f/7b00992f2f734ff28a6bc876162f338e/de7a7ca9345f4c86ad7bd8c78084cc4cc3c7a7bd01c54174b9dcaaf444cdfd60-md.jpg "Blog-34-Forgetting-Curve-Infographic.jpg")
+![Blog-34-Forgetting-Curve-Infographic.jpg](https://storage.googleapis.com/my-course-images/memory%20retention%20curve.jpg)
 
 If you review something a day later, the memory lasts longer. Review it again a few days after that, it lasts even longer. Each retrieval strengthens the memory and slows the decay.
 

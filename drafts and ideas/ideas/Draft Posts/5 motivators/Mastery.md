@@ -17,3 +17,8 @@ To help you accelerate your mastery and benefit from the immediate feedback loop
 I am here to help you succeed, and I look forward to seeing the mastery you build.
 
 Would you like to review the non-negotiable foundational skills (such as reducing word count and embracing non-linear notes) that must be mastered before advancing further in the course? Yes or No.
+
+
+![image.png](https://storage.googleapis.com/my-course-images/mastery.png)
+
+use ai or something to make this a picture taken from a real book instead of a kindle

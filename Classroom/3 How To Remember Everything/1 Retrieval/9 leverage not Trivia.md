@@ -112,7 +112,7 @@ Write prompts representing your understanding of this paragraph:
 
 once you are done you can scroll past this image and see my prompts
 
-![image.png](https://assets.skool.com/f/7b00992f2f734ff28a6bc876162f338e/16f420c8049b4f84b49d9dc3bbaf87882592bd8faf8c4c92b586c7cddcd3249b "image.png")
+![image.png](https://storage.googleapis.com/my-course-images/cloud.png)
 
 ---
 
