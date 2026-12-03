@@ -6,6 +6,10 @@
 
 https://www.lesswrong.com/posts/SXJGSPeQWbACveJhs/the-best-tacit-knowledge-videos-on-every-subject
 
+https://github.com/mattpocock/skills/blob/main/skills/productivity/teach/SKILL.md
+
+https://github.com/janestreet/agent_skills/blob/master/socratic-tutor/SKILL.md
+
 # Beginners mindset
 
 https://x.com/psswordprotectd/status/2067348047994945735
