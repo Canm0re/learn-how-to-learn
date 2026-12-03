@@ -78,7 +78,7 @@ Your existing leaderboard levels (`Knowledge Labourer` → `Knowledge Executive`
 | Skool Levels | Pattern Lab Role | Core Responsibility | Unlocked Privilege / Incentive |
 | --- | --- | --- | --- |
 | **Levels 1–2** (*Knowledge Labourer → Worker*) | **Storyteller** | Post STARR Field Reports; run prescribed Scenarios | Level 2 unlocks the full **Pattern Library** |
-| **Levels 3–5** (*Learner → Focused → Skilled*) | **Interrogator & Tester** | Play Three Hats roles; link "This Reminds Me Of..." cases; stress-test Alpha Patterns | Credited as *Verifier* on Release Patterns; access to AI Pattern-Triage prompts |
+| **Levels 3–5** (*Learner → Focused → Skilled*) | **Interrogator & Tester** | Play Three Hats roles; link "This Reminds Me Of..." cases; stress-test Alpha Patterns. *At Level 4 (Focused): unlock Phase-4 Purpose loop (`72h Test:` prescriptions, `Field Warning`, and `Author Hand-Off Note`)* | Credited as *Verifier* on Release Patterns; Level 4 Transition DM; access to AI Pattern-Triage prompts |
 | **Levels 6–7** (*Expert → Lifetime Learner*) | **Pattern Miner** | Synthesize Rule-of-Three clusters; co-author Alpha Patterns & Force Maps | Credited as *Primary Author*; eligible for monthly top-3 leaderboard rewards |
 | **Levels 8–9** (*Educator → Knowledge Executive*) | **Shepherd** | Triage Day-1 trial members; shepherd Alpha → Beta patterns in Week 4 | Free/discounted membership or consulting credits; scales community without founder burnout |
 
@@ -142,7 +142,7 @@ Every month, we run one **4-Week Pattern Sprint** anchored to one of the Three G
 No generic "great post!" comments. When replying to a Field Report or Scenario, tag your comment with one of three roles (**Three Hats**):
 - **`[Interrogator]`** — Ask 2–3 sharp questions to expose the real bottleneck (e.g., *"Was this an Attention failure, or were you note-hoarding to avoid shipping?"*).
 - **`[This Reminds Me Of...]`** — Share a parallel case from your own work to help us hit the Rule of Three.
-- **`[Gate Check]`** — Point to the exact Three Gates mechanism (Attention, Encoding, or Retrieval) that broke or worked.
+- **`[Gate Check]`** — Point to the exact Three Gates mechanism (Attention, Encoding, or Retrieval) that broke or worked. *(Level 4+ members: end with a 1-line **`72h Test:`** prescribing 1 Library Pattern or concrete next move.)*
 
 ## Feed Categories
 - `📍 Field Reports (STARR)` — Week 1 stories & Day-1 trial bottlenecks
@@ -169,6 +169,7 @@ Keep these three templates linked in your Skool Resources / Classroom Onboarding
 **Actions:** What did you actually do? (Be honest—include any Domesticated Thinking habits like re-reading, tab-hoarding, or reorganizing notes.)
 **Results:** What happened? Did you ship it, retain it, or stall out?
 **Reflections:** Where exactly did the chain break (Gate 1 Attention, Gate 2 Encoding, or Gate 3 Retrieval)? What conflicting tension pulled you off track?
+**Field Warning (1 sentence — optional until Level 4):** If another member hits this exact bottleneck tomorrow, what is the one trap they should cut first?
 
 ---
 *Peers: Tag your reply with `[Interrogator]`, `[This Reminds Me Of...]`, or `[Gate Check]`.*
@@ -187,7 +188,8 @@ Keep these three templates linked in your Skool Resources / Classroom Onboarding
 What this pattern solves and the core mechanism in plain English.
 
 **Context:**  
-When should a Knowledge Executive reach for this pattern? (Be specific about the work situation.)
+When should a Knowledge Executive reach for this pattern? (Be specific about the work situation.)  
+**Who This Unblocks:** 1 line naming the exact bottleneck this saves a peer from (e.g., *Solo builders burning 10+ hours in docs before writing line 1 of code*).
 
 **Problem & Conflicting Forces:**  
 What are the competing pressures making this hard?
@@ -208,9 +210,12 @@ Where does this pattern fail or backfire? What should you do instead?
 - Link to Member Field Report #2
 - Link to Member Field Report #3
 
-**Verified Scenarios:**  
-- Link to Week 3 Scenario Log #1
-- Link to Week 3 Scenario Log #2
+**Verified Scenarios & Impact Log:**  
+- `@Name` — Link to Week 3 Scenario Log #1 — *[1-line concrete delta, e.g., "Cut research loop by ~4 hrs; shipped client brief Thursday."]*
+- `@Name` — Link to Week 3 Scenario Log #2 — *[1-line concrete delta]*
+
+**Author Hand-Off Note (1 sentence, written at Week-4 Release):**  
+*What the Primary Author wants the next cohort to watch for when running this drill gets tedious.*
 
 ```
 
@@ -223,6 +228,7 @@ Where does this pattern fail or backfire? What should you do instead?
 **Pattern Applied:** Name + link to the Alpha or Library Pattern you're testing.
 **Execution Log (3–5 bullets):** What actually happened when you ran the protocol on Day 1–5?
 **Measurable Result (Intrinsic Feedback):** Did you hit the finish line? Could you recall/apply the material without re-checking your notes?
+**Impact Tag (Credit the Source):** Tag `@Author` or `@Prescriber` + 1 concrete line on what their pattern or prescription changed (e.g., *"@Alex — your Output-First prompt killed my tab-hoarding; shipped the 1,200-word spec in 90 mins."*).
 **What Broke / Edge Case:** Where did the pattern feel clunky or fail under pressure? (This feeds Week 4 Shepherding.)
 
 ```
@@ -254,11 +260,27 @@ Your goal over the next 4 weeks isn't to "feel motivated." It's to bring **one r
 
 **Week 4 (Days 22–28): Poster Showcase & Library Release**
 - Post a **Paper 2.0** debrief in `🖼️ Poster Showcase` (a photo of your rough notes/mindmap, a screenshot of what you shipped, and 3 lines on what changed).
-- Shepherds and I will review all Scenario Logs, document edge cases, and publish the winning protocols to **Module 4: The Pattern Library** with all Authors and Verifiers credited.
+- Shepherds and I will review all Scenario Logs, document edge cases, roll verified `Impact Tags` into the Pattern Card's `Verified Scenarios & Impact Log`, collect the Primary Author's 1-sentence `Author Hand-Off Note`, and publish the winning protocols to **Module 4: The Pattern Library** with all Authors and Verifiers credited.
 
 ## Start Now
 Comment below with **one sentence**: what is the exact project or skill you are bringing into this month's Sprint? Then head to `📍 Field Reports` and drop your Week 1 STARR report before Day 7.
 
 ```
 
-If you want to build out the initial **Module 4: Pattern Library** before launching so Day-1 trial members immediately have 3–5 seed patterns to receive as prescriptions, I can extract your first set of **Beta Patterns** directly from your existing Classroom lessons (*Attention On Command*, *The Dream Engine*, and *Retrieval Prompts*).
+## 5. Level 4 (Focused) Transition DM (Unlocks Phase 4 Purpose)
+
+Keep the Day-1 Welcome DM 100% self-oriented (Conversion Firewall). Send this DM only when a member hits **Level 4 (`Focused` — 65 points)** or completes 1 full 4-Week Pattern Sprint (typically Days 35–50) to activate self-transcendent purpose right before the Days 45–90 tedium cliff.
+
+```markdown
+You just hit Level 4 (Focused).
+
+Most people quit around Week 5–6 because the novelty wears off and deliberate practice gets repetitive. Here's the mechanical way to keep compounding without relying on willpower:
+
+Diagnosing a Gate failure in someone else's work forces deeper encoding in your own First Brain than re-reading any lesson.
+
+Starting this week, pick ONE:
+1. Drop a `[Gate Check]` + 1-line `72h Test:` on one Day-1 Bottleneck Report in 📍 Field Reports.
+2. Co-draft one Force Map in ⛏️ Pattern Mining so the next member doesn't burn a week on the same trap.
+
+No quotas, no extra calls—just 1 peer a week when you're already in the feed. Every time someone runs your prescription and tags you in 🧪 Scenario Labs, it logs under your name in the Pattern Library.
+```
