@@ -1,6 +1,6 @@
 # Operationalizing Self-Transcendent Purpose (Pattern Lab Spec)
 
-> **Doctrine & Tone Lock:** This replaces the earlier MTP-style draft. Standalone "mission," "grand vision," or "rallying cry" posts are banned—they violate `README.md` (monochrome discipline, anti-fluff training ground) and contradict `Classroom/1 Attention and Curiosity/2. Dream and Strategy/6. What Pulls You Forward.md` by feeding the ego's **conscious press secretary** (*Stated Preference*). Purpose in *Learn how to learn* is engineered as a mechanical byproduct of shipping, never preached.
+
 
 ## Why This Exists (The Days 45–90 Tedium Cliff)
 The front-door wedge and Days 1–7 trial loop are intentionally self-oriented (escaping *Domesticated Thinking* and productive procrastination). That converts skeptical solo knowledge workers, but purely self-oriented motives decay once novelty fades and deliberate practice turns repetitive around Days 45–90.
