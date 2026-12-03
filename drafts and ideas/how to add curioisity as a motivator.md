@@ -2,40 +2,39 @@
 
 ## 1. Why We Are Doing This
 
-**The Business Goal:** Maximize Day-7 trial conversion to `$67/month` (card up front) inside a 100% async, no-live-calls Skool.com community.
+**Business Goal:** Maximize Day-7 trial conversion to `\$67/month` (card required up front) inside a 100% async, no-live-calls Skool.com community.
 
-**The Customer Reality:** Our buyer is a solo knowledge worker who spends hours scrolling X, watching YouTube video essays, saving bookmarks, and buying courses/communities because it *feels* like moving forward—yet cannot recall or apply what they consumed 24 hours later. They do **not** arrive with a tidy study schedule or formal project notes. If onboarding feels like school homework, they will churn immediately. If the Classroom is left wide open, they will binge theory lessons, feel temporarily inspired, change zero habits, and cancel on Day 6.
+**Customer Reality:** Our buyer is a solo knowledge worker who scrolls X, watches YouTube video essays, saves bookmarks, and joins communities because it *feels* like moving forward—yet cannot recall or apply what they consumed 24 hours later. They do **not** arrive with a tidy study routine or formal project notes. If onboarding feels like school homework, they bounce. If the Classroom is left wide open, they binge theory lessons, feel temporarily inspired, change zero habits, and cancel on Day 6.
 
-**The Behavioral Solution:** Instead of a passive resource library, the 7-day trial is engineered as **one continuous async experiment** running alongside a **1-lesson/day conceptual drip**. It operationalizes three cognitive mechanisms directly on the member's existing X/YouTube consumption habit:
+**Behavioral Design:** The 7-day trial is structured as **one frictionless async experiment** running alongside a **1-lesson/day conceptual drip**. It operationalizes three cognitive mechanisms directly on the member's existing X/YouTube habit and finishes by **Day 4–5**, leaving a 48-hour safety buffer before the Day-7 `\$67` charge:
 
-1. **Prediction Error (Day 0):** Expose the gap between *feeling* like they learn from X/YouTube and drawing a blank when asked to recall their last saved video/thread without peeking.
-2. **Productive Failure & Loewenstein's Information-Gap Theory (Day 1–2):** Let them experience a concrete, zero-shame recall failure on *their own* recent bookmark/video *before* unlocking the fix—creating a narrow, personal curiosity gap (*"Why did my brain delete that?"*).
-3. **Open-Loop Mechanism Test & Cold Retrieval (Day 3–6):** Have them hijack the *next* YouTube video or X thread they were already going to click using one protocol (no notes/bookmarks allowed), then ping them 48 hours later for a cold-recall "Coffee Test." Passing that test on Day 5–6 delivers undeniable personal proof right before the Day-7 `$67` charge.
+1. **Prediction Error & Productive Failure (Day 0–1):** Surface the gap between *feeling* like they learn from X/YouTube and drawing a blank when asked to recall their last saved video/thread without peeking—done privately in DM so there is zero shame and zero double-work.
+2. **Loewenstein's Information-Gap Theory (Day 1–3):** Immediately give them *only* the 2 tactical lessons explaining why their brain deleted that video/thread (`Mission Before Input` + `Interrogate the Material`), then have them hijack the **next** YouTube video or X thread they were already going to click—tied to one real thing they are trying to figure out this week, with **zero notes or bookmarks allowed**.
+3. **Applied Cold Retrieval (Day 4–5):** Test whether the idea actually survived 48 hours via a **1:1 Skool DM** (preventing accidental peeking in the Community tab) focused on how it changes their judgment this week. Passing that test proves the `\$67/mo` "Knowledge Executive" promise before billing hits.
 
 ## 2. The Plan: Two Synchronized Tracks (Day 0–Day 7)
 
-The trial runs on two parallel tracks that reinforce each other:
-
-* **Track A (The Action Loop):** Day 0 Bookmark Mirror (DM) → Day 1–2 Bookmark Autopsy (Post) → Day 3–4 Bouncer Hijack (Post) → Day 5–6 48-Hour Coffee Test (Reply).
-* **Track B (The Daily Drip):** `0 The 3 Gates of Mastery Protocol` drips **1 lesson per day** (Days 0–6) to prove the intellectual value of the subscription without allowing Day-0 bingeing. Lessons 3 and 4 are intentionally swapped so each day's reading powers that day's action.
+* **Track A (The 3-Step Action Loop):** Day 0–1 Bookmark Mirror (DM) → Day 2–3 Bouncer Hijack (Public Post) → Day 4–5 Applied Coffee Test (DM).
+* **Track B (The Daily Drip):** `0 The 3 Gates of Mastery Protocol` drips **1 lesson/day** (Days 0–6) to demonstrate the intellectual depth of the subscription without allowing Day-0 bingeing. Lessons 3 and 4 are intentionally swapped so each day's reading powers that day's action.
 
 | Trial Day | Track A: Member Action & Founder Trigger | Track B: Daily Drip Lesson (1/Day) |
 | --- | --- | --- |
-| **Day 0 (Join)** | Receives Auto-DM asking what their last useful YouTube video/X thread was about without checking (or reply `"blank"`). Founder replies 1:1 and points to the Autopsy. | `0. Adopt the Mindset of Athletes` (ends with the Bookmark Mirror CTA) |
-| **Day 1** | Posts a 3-line **Bookmark Autopsy** in `🔍 Bookmark Autopsies`. Founder diagnoses the "maybe useful later" trap, gives them 1 question for their next scroll, and **manually unlocks Course 1 (`Attention On Command`)**. | `1. The Operator's Manual for Your Mind` (ends with Autopsy template + link) |
-| **Day 2 (Hour 48)** | *If no Autopsy posted:* Founder sends the **Hour-48 Stall DM** (A/B/C diagnostic with a private DM escape hatch). | `2. Attention and Curiosity` (explains why their Autopsy failed → points to Course 1) |
-| **Day 3–4** | Reads `2. Mission Before Input` + `5. Interrogate the Material` in Course 1. Hijacks the **next YouTube video or X thread** they were already going to open: sets 1 selfish question before hitting play, takes **zero notes/bookmarks**, and posts a 3-line **Bouncer Hijack** in `🧪 Bouncer Hijacks`. Founder replies with 1 casual "coffee pushback" question and tells them *not* to answer for 48 hours. | **Day 3:** `4. The Power of the Right Question` *(swapped)* — powers the Bouncer Hijack. **Day 4:** `3. The Diminishing Returns of Active Recall` *(swapped)* — builds tension for the 48h test. |
-| **Day 5–6** | Founder replies to their Day 3–4 thread with an `@[Name]` ping (triggering a Skool notification). Member answers cold without scrolling up. Founder confirms the **Day 0 `"blank"` → Day 5 cold retrieval** shift and **manually unlocks Course 2 (`Encoding`)**. | **Day 5:** `5. The Foundational Power of Memory` — lands the exact day they pass the Coffee Test. **Day 6:** `6. Why Goals Are Making You Miserable` — bridges into Month 1. |
-| **Day 7 (Billing)** | Card charges `$67/mo`. **Course 3** unlocks automatically via Skool's 7-day time-drip. | Full core system now active. |
+| **Day 0 (Join)** | Receives Auto-DM asking what their last useful YouTube video/X thread was about without checking (or reply `"blank"`). **Their DM reply *is* the diagnostic** (no duplicate public confession). Founder replies 1:1 naming the trap and pointing them to the 2 tactical Hijack lessons unlocking tomorrow. | `0. Adopt the Mindset of Athletes` (ends with 1-line pointer to the Auto-DM test) |
+| **Day 1** | Unlocks the **2 Hijack lessons** automatically (no manual waiting room). Reads `2. Mission Before Input` + `5. Interrogate the Material` (~8 min total). | `1. The Operator's Manual for Your Mind` (ends with link to the 2 Hijack lessons) |
+| **Day 2 (Hour 48)** | *Active members:* Hijack the **next YouTube video or X thread** they were already going to open—attach 1 real question they're trying to figure out this week, take **zero notes/bookmarks**, and post a 3-line **Bouncer Hijack** in `🧪 Bouncer Hijacks`. Founder comments within 12–24h locking in 1 standardized Coffee Pushback question. *Stalled members (no DM reply or Hijack yet):* Founder sends the **Hour-48 Stall DM**. | `2. Attention and Curiosity` (explains why passive saves get deleted → links to `🧪 Bouncer Hijacks`) |
+| **Day 3** | *Buffer day* for anyone who stalled on Day 2 to run their Hijack (still finishes 48h test by Day 5, ahead of billing). | `4. The Power of the Right Question` *(swapped)* — reinforces the Hijack |
+| **Day 4–5** | **48 hours after their Hijack post:** Founder sends the **Coffee Test in Skool DM** (never a thread reply, so they can't peek at their Day-2 post). Member answers cold on how the idea changes what they do/think this week. Founder confirms the **Day 0 `"blank"` → Day 4/5 applied cold recall** shift and **manually unlocks Course 2 (`Encoding`)**. | **Day 4:** `3. The Diminishing Returns of Active Recall` *(swapped)* — primes cold retrieval. **Day 5:** `5. The Foundational Power of Memory` — lands alongside the Coffee Test. |
+| **Day 6** | Member explores `Encoding` (Week 2 preview) and sees the Month-1 roadmap. | `6. Why Goals Are Making You Miserable` — bridges into `Dream & Strategy` + Month 1. |
+| **Day 7 (Billing)** | Card charges `\$67/mo`. **Course 3** unlocks automatically via Skool's 7-day time-drip. | Full paid library active. |
 
 ## 3. How We Will Do It: Step-by-Step Skool Setup
 
 ### Step A: Configure Skool Classroom (4 Courses)
 
-*Platform constraint:* In Skool, access controls (`Open to all`, `Only some members`, `Unlock after X days`) are set at the **Course level**, while time-based lesson drip (`Unlock X days after joining`) is set at the **Module (folder) level** inside a course.
+*Platform rules:* Skool sets access controls (`Open to all`, `Only some members`, `Unlock after X days`) at the **Course level**, and time-based drip (`Unlock X days after joining`) at the **Module (folder) level** inside a course.
 
 1. **Course 0: `Start Here: The 3 Gates Protocol` — Access: `Open to all**`
-* Create **7 separate top-level Modules** inside this course (one lesson per Module so Skool can drip them daily):
+* Create **7 top-level Modules** inside this course (1 lesson per Module so Skool drips 1/day):
 * Module 1 (**Day 0 / Immediate**): `0. Adopt the Mindset of Athletes`
 * Module 2 (**Drip: Day 1**): `1. The Operator's Manual for Your Mind`
 * Module 3 (**Drip: Day 2**): `2. Attention and Curiosity`
@@ -45,41 +44,47 @@ The trial runs on two parallel tracks that reinforce each other:
 * Module 7 (**Drip: Day 6**): `6. Why Goals Are Making You Miserable`
 
 
-* **Mandatory edit:** Add a 1-line CTA at the bottom of each lesson pointing to the matching Track A step (e.g., Day 1 links to `🔍 Bookmark Autopsies`; Day 3 links to `🧪 Bouncer Hijacks`).
+* *(Optional UI cleanup: If 6 padlocks in the left sidebar feel cluttered, group these into 4 Modules dripped on Day 0, Day 2, Day 4, and Day 6.)*
+* **Mandatory edit:** Add a 1-line CTA at the bottom of each lesson pointing to the matching Track A step.
 
 
-2. **Course 1: `Attention On Command` — Access: `Only some members**` *(Manual founder unlock after Day 1 Autopsy. Once the community has 15+ active weekly commenters, switch this to `Unlock at Level 2 (5 points)`.)*
-* Upload **only** the `1. Attention On Command` folder (8 lessons, highlighting `2. Mission Before Input` and `5. Interrogate the Material`).
-* At the bottom of `5. Interrogate the Material`, embed the `🧪 Bouncer Hijacks` template and instructions.
-* **Do not** put the 12-lesson `2. Dream and Strategy` folder in Course 1—it distracts trial users from running their first hijack.
+2. **Course 1: `The Bouncer Protocol (Day 1 Action)` — Access: `Unlock after 1 day**` *(No manual gate delay—unlocks automatically on Day 1 so members never stall waiting for approval.)*
+* Upload **ONLY 2 lessons** from `1. Attention On Command`:
+1. `2. Mission Before Input`
+2. `5. Interrogate the Material` (embed the `🧪 Bouncer Hijacks` template and link directly at the bottom of this lesson)
 
 
-3. **Course 2: `Encoding` — Access: `Only some members**` *(Manual founder unlock on Day 5–6 after their 48-Hour Coffee Test reply.)*
+* **Do not** put the other 6 `Attention On Command` lessons or the 12-lesson `Dream and Strategy` folder here—that prevents an 8-lesson binge dump during the trial.
+
+
+3. **Course 2: `Encoding & Full Attention System` — Access: `Only some members**` *(Manual founder unlock on Day 4–5 immediately after the member completes their DM Coffee Test.)*
+* Upload the remaining 6 lessons of `1. Attention On Command` + your `Encoding` module here.
+
+
 4. **Course 3: `How To Remember Everything & Strategy` — Access: `Unlock after 7 days**`
-* Upload `3 How To Remember Everything` and `2. Dream and Strategy` here so they unlock automatically upon conversion, preventing trial-and-rip.
+* Upload `3 How To Remember Everything` and `2. Dream and Strategy` here so they unlock automatically on conversion, preventing trial-and-rip.
 
 
 
 ### Step B: Configure Community Categories & Pinned Post
 
-Create exactly **3 Community Categories** during launch (no "Introduce Yourself" category—intros encourage passive performance):
+Keep the community feed concentrated into **2 Categories** at launch (no "Introduce Yourself" thread):
 
-1. `🔍 Bookmark Autopsies`
-2. `🧪 Bouncer Hijacks`
-3. `💬 Open Discussion`
+1. `🧪 Bouncer Hijacks` (the single primary public action feed—keeps early community activity visibly alive)
+2. `💬 Open Discussion` (questions and observations)
 
-Create **1 Pinned Post** at the top of the Community feed titled **`START HERE: Your First 7 Days (No Course Bingeing)`** containing:
+Create **1 Pinned Post** at the top of the Community feed titled **`START HERE: Your First 7 Days (No Course Bingeing)`**:
 
-* A 3-bullet overview: **Day 1 Bookmark Autopsy → Day 3 Bouncer Hijack → Day 5 Coffee Test**.
-* A note explaining that Course 1 unlocks after the Autopsy, Course 2 unlocks after the Coffee Test, and `Start Here: The 3 Gates Protocol` drips 1 lesson/day.
-* The copy-paste `🔍 Bookmark Autopsies` template below.
+* 3-line summary: **Day 0–1 Bookmark Mirror (DM) → Day 2–3 Bouncer Hijack (Post below) → Day 4–5 Coffee Test (DM)**.
+* Explains that `Start Here` drips 1 short lesson/day, the 2-lesson `Bouncer Protocol` unlocks automatically on Day 1, and `Encoding` unlocks after the Day 4–5 Coffee Test.
+* Includes the copy-paste `🧪 Bouncer Hijacks` template.
 
-### Step C: Exact Copy-Paste Templates & Messages
+### Step C: Exact Copy-Paste Scripts & Templates
 
 **1. Native Skool Auto-DM (Settings → Plugins → Auto DM on join):**
 
 ```text
-Welcome to Learn how to learn. Most of the Classroom is locked on purpose so you don't end up hoarding another course—a new short lesson in "Start Here" unlocks each day.
+Welcome to Learn how to learn. Most of the Classroom is locked on purpose so you don't end up hoarding another course—a short lesson in "Start Here" unlocks each day, and the 2-lesson Bouncer Protocol unlocks tomorrow.
 
 Quick 30-second test before you click anything:
 
@@ -89,181 +94,101 @@ Reply with either the 1-sentence idea, or just reply "blank." (Most people are b
 
 ```
 
-**2. `🔍 Bookmark Autopsies` Post Template (Day 1–2):**
+*Founder 1:1 Reply to their `"blank"` or topic DM:*
 
 ```text
-TITLE: [Autopsy] What I watched vs. what actually stuck
+Completely normal—your brain treats "maybe useful later" content as entertainment and flushes it overnight.
 
-1. OPEN YOUR YOUTUBE HISTORY OR X BOOKMARKS. Grab the last "useful" thing you saved/watched: [Title or topic]
-2. BEFORE RE-OPENING IT: What did you actually remember? (One honest line—"nothing" counts.)
-3. WHY YOU SAVED IT: What fuzzy thing in your life/work were you hoping this would help move forward?
+Tomorrow your 2-lesson Bouncer Protocol unlocks (takes ~8 min to read). Pick ONE real thing you're trying to figure out this week, hijack the next YouTube video or X thread you were already going to open, and drop 3 lines in 🧪 Bouncer Hijacks.
 
 ```
 
-**3. Hour-48 Stall DM (Sent manually on Day 2 to anyone with 0 posts):**
+**2. Hour-48 Stall DM (Sent on Day 2 to anyone who hasn't replied to Auto-DM or posted a Hijack):**
 
 ```text
-Hey [Name] — noticed you haven't dropped a Bookmark Autopsy yet.
+Hey [Name] — noticed you haven't jumped into the Bouncer Hijack yet.
 
 No pressure at all. Usually when someone stalls here it's one of three things:
 
-A) Felt awkward posting "I forgot what I watched" in public.
-B) Opened Skool, saw the locked modules, and wasn't sure what to do next.
-C) Just busy and haven't had 3 minutes to look at it.
+A) Haven't had 10 minutes to read the 2 Bouncer lessons yet.
+B) Not sure what to pick for the "thing I'm trying to figure out this week."
+C) Felt awkward posting in the feed.
 
-Reply A, B, or C—and if it's A, you can just tell me right here in DM instead.
+Just reply A, B, or C—and if it's C, you can send your 3 lines right here in DM instead.
 
 ```
 
-*(If they reply `A`, let them send the 3-line Autopsy privately in DM and still unlock Course 1.)*
-
-**4. `🧪 Bouncer Hijacks` Post Template (Day 3–4):**
+**3. `🧪 Bouncer Hijacks` Post Template (Day 2–3):**
 
 ```text
 TITLE: [Hijack] Topic of the video/thread
 
-1. QUESTION FOR THE BOUNCER (the 1 thing I actually needed before hitting play):
+1. WHAT I'M TRYING TO FIGURE OUT THIS WEEK (one real decision, idea, or thing I want to move forward):
 2. NO-NOTES VERDICT (what changed how I think/act — or "failed my question, closed it at 3 min"):
-3. 48-HOUR COFFEE TEST: In 2 days, ask me [1 specific thing from this] without letting me scroll up.
+3. 48-HOUR COFFEE TEST: In 2 days, DM me and ask how this changes [specific thing] without letting me check this post.
 
 ```
 
-*Founder Reply Rules on Hijack Posts:*
+*Founder Comment Rules on Hijack Posts (within 12–24h):*
 
-* **Standard hijack:** Do not give empty praise. Reply within 12–24h with one concrete scenario: *"Locked in. Pretend we're grabbing coffee in 2 days and I push back on this: [1 realistic snag]. Don't answer yet—I'll ping you in 48 hours."*
-* **Early close (`"closed it at 3 min"`):** Validate it immediately: *"That's a real win—Good Students finish bad videos out of guilt, Knowledge Executives close the tab. Run this once more tomorrow on a video that actually earns your time."*
+* **If they closed a bad video early (`"closed it at 3 min"`):** Reply: *"That's a real win—Good Students finish mediocre videos out of guilt, Knowledge Executives close the tab. Run this once more tomorrow on a video/thread that actually earns your time."*
+* **If they completed a Hijack:** Do **not** give generic praise. Pick **1 of these 3 standardized Coffee Pushback prompts** and comment:
+1. *"Locked in. In 48 hours I'll DM you cold to ask: how does this change one actual decision or move you're making this week?"*
+2. *"Locked in. In 48 hours I'll DM you cold to ask: what's the main situation where this advice would actually break?"*
+3. *"Locked in. In 48 hours I'll DM you cold to ask: if a skeptical friend pushed back on this idea over coffee, what's your 2-sentence rebuttal?"*
 
-**5. Day 5–6 Coffee Test Ping & Course 2 Unlock:**
 
-* **48 hours after their Hijack post**, reply to your own comment on their thread:
-`@[Name] 48 hours is up. Don't scroll up—what's your answer?`
-* **After they reply cold**, unlock **Course 2 (`Encoding`)** and send this 2-line DM:
-`Day 0 you were blank on what you watched yesterday. Today you just pulled that idea cold 48 hours later with zero notes. I unlocked Encoding—Week 2 is how we make 20 of these stick for 30+ days.`
 
-### Step D: Daily 10-Minute Founder Operating Cadence
+**4. Day 4–5 Applied Coffee Test (Sent in Skool DM — NEVER as a thread reply):**
 
-Run this checklist once per day inside Skool (no external tools required at launch; optional Zapier webhook on "New Member" + 48h delay can remind you of Step 4):
+```text
+Hey [Name] — 48 hours is up on your [Topic] hijack.
 
-1. **DMs (3 min):** Reply to new Auto-DM `"blank"` / topic responses; point them to `🔍 Bookmark Autopsies`.
-2. **Autopsies (3 min):** Comment on new `🔍 Bookmark Autopsies` posts (name the trap + give them 1 concrete question for their next scroll), then open their profile in **Members** and toggle **Course 1** on.
-3. **48-Hour Coffee Queue (2 min):** Open `🧪 Bouncer Hijacks`, check posts dated **2 days ago**, and drop the `@[Name]` cold-check ping. Unlock **Course 2** for anyone who answered yesterday's ping.
-4. **Hour-48 Stall Check (2 min):** Open **Members**, filter `Joined: 2 days ago` with `0 posts`, and send the A/B/C Stall DM.
+Don't open the Community tab or peek at your post. Cold from memory: [paste the exact pushback question you picked from #1–#3 above].
+
+```
+
+**5. Course 2 Unlock DM (Sent immediately after they reply cold):**
+
+```text
+Look at that gap: Day 0 you were blank on what you watched yesterday, and today you just pulled an applied answer cold 48 hours later with zero notes.
+
+I just unlocked Course 2 (Encoding + the rest of Attention On Command) in your Classroom. Week 2 is how we scale this so you can hold 20+ ideas like this for 30+ days.
+
+```
+
+### Step D: External 5-Column Tracker & Daily Founder Ops (10–15 Min/Day)
+
+Because Skool has no native filter for *"Joined 2 days ago + 0 posts"* or *"48-hour Coffee DM due,"* maintain a single **Google Sheet or Notion table** from Member #1:
+
+| Name | Join Date | Day-0 DM Reply? | Hijack Date | Coffee DM Due (+2d) | Status |
+| --- | --- | --- | --- | --- | --- |
+| Alex M. | Dec 3 | `"blank"` | Dec 5 | **Dec 7** | Unlocked C2 |
+
+**Daily Founder Checklist (once per day):**
+
+1. **Log new joins & reply to Day-0 DMs (3 min):** Add new members from Skool's Members tab (sorted by newest) to the sheet; reply to `"blank"` / topic DMs.
+2. **Send Hour-48 Stall DMs (2 min):** Filter sheet for `Join Date = 2 days ago` AND no Hijack yet → send A/B/C DM.
+3. **Comment on new `🧪 Bouncer Hijacks` (4 min):** Drop 1 of the 3 standardized pushback comments and log `Coffee DM Due = Today + 2 days` on the sheet.
+4. **Run today's Coffee Test DMs & unlocks (4 min):** Filter sheet for `Coffee DM Due = Today` → send the cold DM. For anyone who answered yesterday's Coffee DM, toggle **Course 2** on in Skool and send the unlock DM.
 
 ## 4. How We Will Test If It's Good (Falsification Scorecard)
 
-Track these 7 metrics across your **first 20–30 trial members** in a simple spreadsheet updated every Sunday using Skool's Members tab, DM inbox, and Classroom progress bars.
+Track these 7 metrics across the **first 20–30 trial members** in the same sheet and review every Sunday.
 
-| Metric (Day 1–7) | How to Measure in Skool | Target | Red-Flag Signal (Broken Loop / Bingeing) |
+| Metric (Day 1–7) | Where to Measure | Target | Red-Flag Signal (Broken Loop / Bingeing) |
 | --- | --- | --- | --- |
-| **1. Mirror Reply Rate (Day 0)** | `%` of joins replying to Auto-DM (`"blank"` or topic) within 24h | `≥ 65%` | `< 35%` replies, or generic *"Thanks, excited!"* replies ignoring the test. |
-| **2. Autopsy Activation (48h)** | `%` of joins completing a Bookmark Autopsy (public post or `A`-option DM) within 48h | `≥ 55%` | High `"blank"` DM replies (`> 60%`) but `< 25%` posting an Autopsy. |
-| **3. Hijack Execution (Day 3–4)** | `%` of Course 1 unlocks posting in `🧪 Bouncer Hijacks` within 48h | `≥ 55%` of unlocks | `75%+` of Course 1 lessons checked off with **0** Hijack posts (course bingeing). |
-| **4. Honest Kill Rate** | `%` of Hijacks reporting an early tab-close (`"closed at 3 min"`) or admitting a gap | `15%–35%` | `0%` early closes + polished, essay-style summaries (signals secret note-taking / "Good Student" performance). |
-| **5. Coffee Test Cold Rate (Day 5–6)** | `%` of Day-5 `@mention` pings getting an unedited cold reply within 24h | `≥ 65%` of pings | Ghosting the ping, or overly polished AI/note-copied replies. |
-| **6. Drip-Only Lurkers** | `%` of joins completing `≥ 4` daily drip lessons with `0` Autopsies and `0` Hijacks | Track conversion split | High Drip-Only Lurker share (`> 40%`) **combined with** high Day-6 cancellation (means the drip is acting as a free newsletter substitute). |
-| **7. Day-7 Retention Lift** | `$67` conversion rate: **Coffee Test Completers** vs. **Non-Completers** | `≥ 2.5×` higher for Completers | Flat conversion between Completers and Non-Completers (means the loop isn't driving perceived transformation). |
+| **1. Mirror Reply Rate (Day 0–1)** | `%` of joins replying to Auto-DM (`"blank"` or topic) within 24h | `≥ 65%` | `< 35%` replies, or generic *"Thanks, excited!"* replies ignoring the test. |
+| **2. Hijack Execution (Day 2–3)** | `%` of joins submitting a `🧪 Bouncer Hijack` (public post or `C`-option DM) by Day 4 | `≥ 50%` | High lesson completion on Course 0/1 (`> 70%`) paired with `< 25%` posting a Hijack (passive consumption). |
+| **3. Honest Kill Rate** | `%` of Hijacks reporting an early tab-close (`"closed at 3 min"`) or admitting a gap | `15%–35%` | `0%` early closes + long essay-style summaries (signals secret note-taking / "Good Student" performance). |
+| **4. Coffee DM Cold Rate (Day 4–5)** | `%` of 48h Coffee DMs receiving a genuine cold, applied answer within 24h | `≥ 65%` of DMs sent | Ghosting the DM, or overly polished AI/note-copied walls of text. |
+| **5. Pre-Billing Completion Rate** | `%` of Coffee Tests completed **before Day 6** (at least 24h before `\$67` charge) | `≥ 80%` of completers | Members routinely hitting their 48h test on Day 7/8 (timeline is still slipping past the billing cliff). |
+| **6. Drip-Only Lurkers** | `%` of joins completing `≥ 4` Course 0 drip lessons with `0` Hijacks | Compare Day-7 conversion | High Drip-Only Lurker share (`> 40%`) **plus** high Day-6 cancellation (drip is acting as a free newsletter substitute). |
+| **7. Day-7 Retention Lift** | `\$67` conversion rate: **Coffee DM Completers** vs. **Non-Completers** | `≥ 2.5×` higher for Completers | Flat conversion between Completers and Non-Completers (loop isn't creating felt `\$67/mo` value). |
 
 ### Explicit Pivot Rules (After First 20–30 Trial Members)
 
 * **If Mirror Reply Rate `< 40%`:** Cut the Auto-DM down to 3 sentences total.
-* **If Mirror Replies `> 60%` but Autopsy Activation `< 40%`:** Make the Bookmark Autopsy **DM-only** and reserve public posting strictly for Day 3 (`🧪 Bouncer Hijacks`).
-* **If Course 1 lesson completion `> 70%` but Hijack Execution `< 30%`:** Course 1 has too many lessons unlocked at once—strip Course 1 down to **only** `2. Mission Before Input` and `5. Interrogate the Material` until their first Hijack is posted.
-* **If Drip-Only Lurkers cancel at Day 6 while Loop Completers convert:** Tighten the bottom CTAs in the daily drip lessons (or shorten the essays) so reading never feels like "enough." If Drip-Only Lurkers convert strongly too, leave the drip untouched.
-
-# critique of the plan
-
-### Overall Verdict
-
-This is a massive upgrade over where you started. Whoever/whatever generated this actually listened to the cognitive principles: anchoring on X bookmarks and YouTube watch history meets your buyer in their real habit, the `"blank"` Auto-DM removes shame, the Day 0 → Day 5 arc directly targets Day-7 conversion, and the Falsification Scorecard (especially **Honest Kill Rate** and **Drip-Only Lurkers**) is legitimately sharp.
-
-**However, if you launch this exact spec as written, it will break in five predictable places**—mostly around **7-day timeline math**, **friction before payoff**, and **Skool's actual UI mechanics**. 
-
-Here are the 5 structural flaws to fix before you build it.
-
----
-
-### 1. The Day 0 → Day 1 Redundancy + Manual-Unlock Dead Zone (Biggest Conversion Risk)
-
-Look at what you’re making a new paying-intent trialist do before they get *any* actual method:
-1. **Day 0 Auto-DM:** *"Think of your last saved YouTube video/X thread. Can you remember it? Reply `'blank'`."*
-2. Wait for founder to reply 1:1 and tell them to go post a Bookmark Autopsy.
-3. **Day 1 Public Post:** *"Grab your last saved YouTube video/X thread. What did you remember? (`'nothing'` counts.)"*
-4. Wait up to **24 hours** for founder to manually toggle Course 1 on.
-
-**Two things go wrong here:**
-* **Curiosity decay:** You open a clean Loewenstein information gap on Day 0 (`"blank"`), and then instead of letting them act on that itch, you ask them to repeat almost the exact same confession publicly in a forum—and then sit in a locked waiting room for up to 24 hours.
-* **The 7-day math breaks on normal human delays:** If someone joins Monday, stalls until your Wednesday Hour-48 DM, posts their Autopsy Wednesday night, gets Course 1 unlocked Thursday morning, reads lessons and runs a Hijack Friday… **48 hours later is Sunday—Day 7/8, *after* their $67 card charge.** Your primary proof-of-value event misses the billing cliff.
-
-**Surgical Fix:**
-* **Collapse Day 0 and Day 1, and start the clock earlier.** Make the Auto-DM point straight to the 3-line Autopsy (or accept their DM reply *as* the Autopsy for Day 0—don't make them do the same recall test twice).
-* **Don't gate the Hijack protocol behind a manual unlock.** Put the 2 short lessons required to run the Bouncer Hijack (`2. Mission Before Input` + `5. Interrogate the Material`) directly into **Day 1** of the open Start Here track, so a member can do **Autopsy (Day 0–1) → Hijack (Day 2–3) → Coffee Test (Day 4–5)**. That buys you a 48-hour safety buffer before Day-7 billing. Use the manual unlock for *bonus/deeper* Course 1 material or Course 2 (`Encoding`).
-
----
-
-### 2. You Built a 15-Lesson Binge Trap Inside an Anti-Binge System
-
-Count the lessons unlocked during the 7-day trial in this spec:
-* **Course 0:** 7 daily drip lessons (`0` through `6`).
-* **Course 1:** 8 lessons unlocked all at once after the Autopsy.
-* **Total:** **15 lessons + 4 interactive tasks in 7 days.**
-
-This directly contradicts your own diagnosis. Even the spec's own Pivot Rule confesses to the flaw: *"If Course 1 lesson completion > 70% but Hijack Execution < 30%: strip Course 1 down to only lessons 2 & 5."* 
-
-Why wait 30 churned trialists to fix an error you already spotted on paper? And why drip conceptual essays like `6. Why Goals Are Making You Miserable` on Day 6 when you're trying to train *less consumption, more encoding*? Track B (a daily reading habit) actively competes with Track A (an action habit) and creates the exact "Drip-Only Lurker" problem you're worried about.
-
-**Surgical Fix:**
-* **Cut Course 1's trial payload down to ONLY the 2 lessons needed for the Hijack** (`Mission Before Input` + `Interrogate the Material`). Move the other 6 lessons to unlock *after* their first Hijack post (or into Week 2).
-* **Cut Course 0 from 7 lessons to 3–4 short, tactical triggers** synced strictly to the actions (Day 0: Mindset + Autopsy; Day 2: Why Autopsies Fail + Hijack setup; Day 4: Why Cold Retrieval Works; Day 6: How Week 2 Scales This). Move pure-essay pieces like `Why Goals Are Making You Miserable` into post-Day-7 content so the trial feels like a **drill**, not a newsletter.
-
----
-
-### 3. Skool’s UI Breaks the "Don't Scroll Up" Coffee Test
-
-Look at Step C.5:
-> *48 hours after their Hijack post, reply to your own comment on their thread: `@[Name] 48 hours is up. Don't scroll up—what's your answer?`*
-
-In Skool, clicking an `@mention` notification drops the user **directly into that post**, with their original Day-3 summary and your Day-3 question sitting visually right above the reply box. Telling a human brain "don't look at the text two inches above your cursor" destroys the integrity of a cold-retrieval test—they'll catch keywords in peripheral vision and either peek out of habit or feel like the test was fake.
-
-**Surgical Fix:**
-* **Run the 48-Hour Coffee Test in Skool DM, not as a thread reply.** Send a clean DM: *"48 hours is up—without opening the Community tab, how would you answer [the pushback scenario]?"*
-* Bonus: DMs trigger a cleaner notification, feel higher-stakes and more personal right before billing, prevent accidental peeking, and make the follow-up Course 2 unlock DM seamless in the same thread.
-
----
-
-### 4. The "Daily 10-Minute Cadence" Will Silently Break Around Member #15
-
-The spec assumes Skool has CRM features it doesn't actually have:
-* Skool has **no native filter** for `Joined: 2 days ago AND 0 posts` (you have to sort Members by newest and manually click/scan profiles).
-* Skool has **no native reminder** for *"show me Hijack posts from 48 hours ago that I haven't pinged yet."*
-* Writing a custom diagnostic reply to every Autopsy + inventing a custom "realistic snag" coffee pushback for every Hijack + tracking 48-hour clocks manually + toggling Course 1 & Course 2 permissions per member is **not 10 minutes/day** once you pass ~10 active trialists—it's 30–45 minutes of fragmented admin where people *will* slip through the cracks and miss their Day-5 ping.
-
-**Surgical Fix:**
-* **Use a dead-simple 1-tab tracker (Notion, Airtable, or Google Sheet)** from Day 1 with 5 columns: `Name | Join Date | Autopsy (Y/N) | Hijack Date → Coffee DM Due Date | Status`. If you don't track due dates outside Skool, you will miss Coffee Tests.
-* **Standardize 3 reusable "Coffee Pushback" prompts** so you aren't inventing bespoke Socratic scenarios from scratch for every YouTube video (e.g., *1. "Explain how you'd apply this to your current week in 2 sentences," 2. "What's the main case where this advice actually breaks?", 3. "If a skeptical client challenged this, what's your rebuttal?"*).
-
----
-
-### 5. The $67/Month Value Gap ("Remembering a YouTube Video" ≠ "Knowledge Executive")
-
-Using YouTube/X bookmarks is a **great Day-0 wedge** because it's instant and zero-friction. 
-
-**The risk:** On Day 6, right before paying **$67/month** (which is high-ticket for Skool—close to $800/year), a sharp solo knowledge worker asks: *"Okay, cool, I remembered one YouTube video 48 hours later. Is that worth $67 every month?"*
-
-Your `README.md` promises: *"Turn information into clear thinking and better output... ship meaningful output every week."* Right now, the Hijack template stops at *"what changed how I think/act"*—it's still anchored to consumption, not **output**.
-
-**Surgical Fix:**
-* **Upgrade Line 1 of the Bouncer Hijack** from *"the 1 thing I actually needed before hitting play"* to:
-  > **`1. LIVE WORK BOTTLENECK:`** *The specific decision, draft, client problem, or project I'm working on this week that this video/thread might help with.*
-* **Upgrade the Coffee Test** to ask for **applied recall, not trivia recall**: *"Without peeking, how does what you extracted change [that specific work bottleneck] this week?"* Now Day 5 proves the actual $67/mo promise: turning raw inputs into usable judgment on real work.
-
----
-
-### Quick Skool Platform Fact-Check
-* **7 single-lesson modules in Course 0:** Technically works for daily drip in Skool, *but* visually it stacks 7 folders with 6 padlocks on the left sidebar. If you trim Course 0 to 3–4 tactical modules labeled clearly (`Day 0: The Mirror`, `Day 1: The Bouncer`, `Day 4: The Coffee Test`), it looks intentional and matches your `README`'s anti-overwhelm rule.
-* **Level 2 unlock later:** Good instinct to keep unlocks manual at launch (`<15` active commenters). Level 2 (5 points) in Skool requires 5 likes from *other* members—if you turn that on too early in a quiet community, nobody can ever unlock Course 1.
-
-### Bottom Line: Should You Ship It?
-**Yes—after applying Fixes #1, #2, and #3.** Keep the Auto-DM, the Bookmark Autopsy, the Bouncer Hijack, the 48-hour Coffee Test, and the Falsification Scorecard—those are genuinely strong. Just:
-1. Eliminate the Day 0/Day 1 double-confession and don't manually gate the 2 Hijack lessons,
-2. Cut the trial classroom down from 15 lessons to ~5 tight tactical ones, and
-3. Deliver the 48-hour Coffee Test in DM (tied to a real work bottleneck) tracked on a 5-column sheet.
+* **If Hijack Execution `< 35%`:** Make `Course 1 (The Bouncer Protocol)` open on **Day 0** (instead of Day 1) so motivated joins can run their first Hijack the same day they experience the `"blank"` DM.
+* **If Pre-Billing Completion `< 65%`:** Shorten the Coffee Test window from **48 hours to 24 hours** so even Day-3 stallers still hit proof-of-shift by Day 4–5.
+* **If Drip-Only Lurkers cancel on Day 6 while Completers convert:** Collapse Course 0 from 7 daily essays to 3–4 short tactical triggers synced strictly to the Hijack and Coffee Test. If Drip-Only Lurkers convert strongly too, leave the 7-day drip untouched.

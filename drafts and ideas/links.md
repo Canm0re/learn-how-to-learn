@@ -34,6 +34,8 @@ https://docs.google.com/document/d/1LLZK_34Oer9LwuqAv-pqxfXlR8n7V8zJ_MO323R7egI/
 
 - [How the World’s Top Entrepreneurs Get So Much Done Every Day – Maui Mastermind](https://mauimastermind.com/blog/5-time-habits-top-entrepreneurs-ceos-leverage/)
 - [The Lazy Genius Way — The Lazy Genius](https://www.thelazygeniuscollective.com/way)
+- [https://www.bjfogg.com/course](https://www.bjfogg.com/course)
+
 
 # The Pinned Post
 - [ACTOR method](https://docs.google.com/document/d/1b5uv30KuIEEsX9F6ReFkHAvq5NCLrIp7zlGSNmQNu6M/edit?tab=t.0)
