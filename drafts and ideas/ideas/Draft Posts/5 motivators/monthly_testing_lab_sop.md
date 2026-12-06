@@ -35,7 +35,7 @@ Tie the 9 existing Skool levels (`Knowledge Labourer` → `Knowledge Executive`)
 
 ## 2. Member Lifecycle & Guardrails
 
-New members join to fix their own bottleneck and ship real work. That self-focus drives Day-7 paid conversions, then loses steam around Days 45–90 when daily practice feels repetitive. Move members through four stages without adding extra calls or rituals:
+New members join to fix their own bottleneck and ship real work. That self-focus drives Day-7 paid conversions, then loses steam around Days 45–90 when daily practice feels repetitive. Each 30-day sprint compounds **Module 4** (making Month 6 stronger than Month 1) and gives members named Library ownership they would lose if they cancel. Move members through four stages without adding extra calls or rituals:
 
 | Stage | Window | Member Goal | Core Skool Loop |
 | --- | --- | --- | --- |
@@ -56,7 +56,7 @@ New members join to fix their own bottleneck and ship real work. That self-focus
 Give every trial member a live win before billing starts on Day 7.
 
 1. **Day 1 — Send Welcome DM (Within 1 Hour of Join):** Assign one 5-minute action: read Lesson 0 (*"Adopt the Mindset of Athletes"*) and post a **Bottleneck Field Report** in `📍 Field Reports` naming one real project or skill where they stall in busywork.
-2. **Days 2–3 — Deliver Playbook Match (Within 48 Hours):** Founder or a **Guide (Levels 8–9)** replies in the comments with 1 Proven Playbook from Module 4 and 1 matching Three Gates lesson.
+2. **Days 2–3 — Deliver Playbook Match (Within 48 Hours):** Founder or a **Guide (Levels 8–9)** guarantees a comment reply with 1 Proven Playbook from Module 4 and 1 matching Three Gates lesson *(Level 4+ members may also add optional `72h Test:` matches, capped at 1 peer/week)*.
 3. **Days 4–6 — Run 72-Hour Field Test:** The trial member runs that single Playbook on live work and posts a 3-line **Field Test Debrief** in `🧪 Field Tests` showing what they shipped and what changed.
 4. **Day 7 — Unlock Level 2 & Enter the Sprint:** Posting their Field Report, replying, and logging their test earns 5 points → **Level 2 (`Knowledge Worker`)**, unlocking the full **Playbook Library** as billing starts.
 
@@ -64,10 +64,10 @@ Give every trial member a live win before billing starts on Day 7.
 
 Rotate the monthly focus across the Three Gates: **Month 1: Gate 1 — Attention** (finish real work, close extra tabs), **Month 2: Gate 2 — Encoding** (break down dense material), and **Month 3: Gate 3 — Retrieval** (recall key facts under pressure).
 
-| Week | Stage | Member Actions | Owner / Guide Actions | Output |
+| Week | Stage | Member Actions | Owner / Builder / Guide Actions | Output |
 | --- | --- | --- | --- | --- |
 | **Week 1** (Days 1–7) | **Field Reports** | Post 1 Field Report; reply to 2 peers using the **Three Roles** | Pin the Sprint Kickoff Post on Day 1; model Three-Role replies | Clear **Field Reports** |
-| **Week 2** (Days 8–14) | **Build the Fix** | Map the tug-of-war; replace buzzwords with physical steps; draft Playbooks | Post the pinned **Rule-of-Three Thread** on Day 8; group 3+ matching reports | 2–3 **Draft Playbooks** |
+| **Week 2** (Days 8–14) | **Build the Fix** | Map the tug-of-war; replace buzzwords with physical steps; draft Playbooks | Owner posts pinned **Rule-of-Three Thread** on Day 8; Builders (Levels 6–7) group 3+ matching reports | 2–3 **Draft Playbooks** |
 | **Week 3** (Days 15–21) | **Field Tests** | Run 1 Draft or Library Playbook on live work for 5–7 days; post log + `Credit Tag` | Spot-check logs; nudge silent members to ship | **Field Test Logs** |
 | **Week 4** (Days 22–28) | **Show & Publish** | Post proof of shipped work in `🖼️ Shipped Work` | Review logs; note where Playbooks break; add verified `Credit Tags` & `Author Notes`; publish winners | **Proven Playbooks** in Module 4 |
 
@@ -77,21 +77,23 @@ Rotate the monthly focus across the Three Gates: **Month 1: Gate 1 — Attention
   - **`[Questioner]`**: Ask 2–3 direct questions to expose the real snag (*"Did your focus slip, or did you hoard notes to delay shipping?"*).
   - **`[Same Here]`**: Share a matching case from your own work to build evidence for Week 2.
   - **`[Gate Check]`**: Name the Three Gates lesson that explains the result.
-- **Week 2 (Rule of Three + Tug-of-War):** Promote a bottleneck to a Draft Playbook once **3 different members** hit the same wall. Trade vague advice (*"stay disciplined"*) for physical steps (*"write the final question on paper before you open the book"*). Name the two competing urges pulling the worker apart (Example: *ship a draft by Friday* vs. *read one more tutorial to feel safe*), then draft 2–3 Playbooks using Template B.
+- **Week 2 (Rule of Three + Tug-of-War):** Builders (Levels 6–7) and senior members promote a bottleneck to a Draft Playbook once **3 different members** hit the same wall. Trade vague advice (*"stay disciplined"*) for physical steps (*"write the final question on paper before you open the book"*). Name the two competing urges pulling the worker apart (Example: *ship a draft by Friday* vs. *read one more tutorial to feel safe*), then draft 2–3 Playbooks using Template B.
 - **Week 3 (Live Field Tests):** Members run 1 Playbook on a real deliverable for 5–7 days and log the outcome in `🧪 Field Tests` (Template C). The live work grades the result—either it ships on schedule or stalls out. Every log includes a `Credit Tag` (`@Author` or `@Helper` + 1 concrete result), which fires Skool's notification bell so the helper sees the exact peer they unblocked.
 - **Week 4 (Show & Publish):** Members post proof in `🖼️ Shipped Work` (a photo of a hand-drawn sketch, a screenshot of the finished file, or a 5-line before-and-after log). Guides review every Field Test Log, document where each Playbook breaks, copy verified `Credit Tags` into `Verified Tests & Results`, collect the Primary Author's 1-sentence `Author Note`, and publish winners from *Draft* to **Proven** in **Module 4: The Playbook Library**—naming the *Primary Author*, *Contributors*, and *Testers*. Seed next month's Week 1 with unsolved snags from Week 4.
 
 ## 5. Procedure: Stage 4 Unlock (Past Day 45)
 
-Keep members active past Month 3 by turning peer diagnosis into fast brain training embedded directly in existing templates (under 20 seconds per field).
+Keep members active past Month 3 by pairing fast brain training with helping newer members behind them—writing one concrete tip for the next cohort helps members stick with repetitive drills longer than solo goals do, all inside existing templates (under 20 seconds per field).
 
 - **Unlock Trigger:** Member hits **Skool Level 4 (`Focused` — 65 points)** OR completes **1 full 4-Week Sprint** (1 `🧪 Field Tests` log + 1 `🖼️ Shipped Work` post + 3 Three-Role comments), typically Days 35–50.
 - **Trigger Action:** Send the **Level 4 Transition DM** (Section 7.4). Never send this on Day 1.
-- **Unlocked Template Fields:**
+- **Stage 4 Unlocked Fields (Level 4+ Only):**
   1. **`📍 Field Reports`:** Fill in the 1-sentence **`Trap Warning`** (Levels 1–3 leave it blank).
   2. **Three Roles (`[Gate Check]`):** Add a 1-line **`72h Test:`** giving 1 Library Playbook or concrete next step.
-  3. **`⛏️ Build the Fix` → Module 4 Library:** Fill in **`Who This Helps`**, **`Verified Tests & Results`**, and the 1-sentence **`Author Note`** (collected by Guides at Week-4 Release).
-  4. **`🧪 Field Tests`:** Require **`Credit Tag`** (`@Author` or `@Helper` + 1 concrete result) on every test log so contributors see who they unblocked.
+  3. **Playbook Card (`Template B`, Week-4 Release):** Primary Authors add the 1-sentence **`Author Note`** (collected by Guides at release).
+- **All-Stages Peer-Impact Fields (Required Before & After Stage 4):**
+  - **`🧪 Field Tests` (`Template C`):** Every member includes a **`Credit Tag`** (`@Author` or `@Helper` + 1 concrete result) on every test log so Stage 4+ contributors see the exact peer they unblocked via Skool's notification bell.
+  - **Playbook Card (`Template B`):** Builders and Guides fill in **`Who This Helps`** at draft and copy verified `Credit Tags` into **`Verified Tests & Results`** at Week-4 Release.
 
 ## 6. Metrics & 60-Day Reset Rules
 
@@ -152,7 +154,7 @@ Every month, we run one **4-Week Sprint** focused on one of the Three Gates:
 - **Week 4 — Show & Publish:** Share proof of what you shipped. Proven Playbooks enter the permanent **Playbook Library** in the Classroom, listing your name as Author or Tester.
 
 ## Your First 7 Days (Follow These Steps)
-1. **Day 1:** Post your first **Bottleneck Field Report** in `📍 Field Reports` using the template below. Lead with the real problem blocking you today.
+1. **Day 1:** Post your first **Bottleneck Field Report** in `📍 Field Reports` using the Field Report template in Classroom Onboarding. Lead with the real problem blocking you today.
 2. **Days 2–3:** Get your **Playbook Match** in the comments from me or a Guide (Levels 8–9).
 3. **Days 4–6:** Run that single Playbook on your real work for 72 hours and post a 3-line **Field Test Debrief** in `🧪 Field Tests`.
 4. **Day 7:** Reach **Level 2 (Knowledge Worker)** (5 points) to unlock the full **Playbook Library** in the Classroom.
