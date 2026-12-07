@@ -14,10 +14,8 @@ All core conversation happens in the **public forum** so the community stays vis
 
 Fix these four gaps in your repo before inviting trial members:
 
-1. **Write and upload the `Encoding` course.** Right now, `Classroom/` jumps from `1 Attention and Curiosity` straight to `3 How To Remember Everything`. Finish `Encoding` (from `drafts and ideas/Encoding/`) so Month 2 and Day-7 access match what you promise.
-2. **Strip raw `>>>` flashcard blocks from every lesson.** Several Classroom files contain raw flashcard lines (`Question >>>>>>>>>>>>>>>>> Answer`) inside the text. Remove them before pasting lessons into Skool.
-3. **Make `5. Interrogate the Material` stand on its own.** Add a 3-line recap at the top listing the 3 setup questions (since Day-1 members skip Lessons 3–4), and replace every old `"Trial"` reference with `"Start Here"`.
-4. **Fix Lesson 5 and trim long essays in `Start Here`.** `5. Use AI to for deeper thinking.md` (12 min) and `6. Why Goals Are Making You Miserable.md` (17 min) are long essays, not quick daily reads. Either tighten them to ~5–7 minutes or label them honestly as longer reads.
+1. **Make `5. Interrogate the Material` stand on its own.** Add a 3-line recap at the top listing the 3 setup questions (since Day-1 members skip Lessons 3–4), and replace every old `"Trial"` reference with `"Start Here"`.
+2. **Fix Lesson 5 and trim long essays in `Start Here`.** `5. Use AI to for deeper thinking.md` (12 min) and `6. Why Goals Are Making You Miserable.md` (17 min) are long essays, not quick daily reads. Either tighten them to ~5–7 minutes or label them honestly as longer reads.
 
 ---
 
